@@ -1,0 +1,384 @@
+12-24 20:59:27.142   898   898 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 20:59:27.241  1312  1745 D nativeloader: Load /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.uncompressed.apk!/lib/x86_64/libcronet.126.0.6452.4.so using isolated ns clns-8 (caller=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.uncompressed.apk): ok
+12-24 20:59:27.256  1312  1991 W chromium: [1224/205927.256357:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-24 20:59:27.280   549   982 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=tv.dukkan.mythboundfighters/.MainActivity} with LAUNCH_SINGLE_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-24 20:59:27.311   549  1816 D CoreBackPreview: Window{8b67848 u0 Splash Screen tv.dukkan.mythboundfighters}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@e513bb7, mPriority=0, mIsAnimationCallback=false}
+12-24 20:59:27.391  1370  1623 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-24 20:59:27.391  1370  1623 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-24 20:59:27.391  1370  1623 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-24 20:59:27.398   549   587 I ActivityManager: Start proc 2001:tv.dukkan.mythboundfighters/u0a209 for next-top-activity {tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 20:59:27.664  2001  2001 W ziparchive: Unable to open '/data/app/~~Xc5qhDO-RgW9_d97W9oeiQ==/tv.dukkan.mythboundfighters-llSbL_7dt4t7sdU_TgToDw==/base.dm': No such file or directory
+12-24 20:59:27.664  2001  2001 W ziparchive: Unable to open '/data/app/~~Xc5qhDO-RgW9_d97W9oeiQ==/tv.dukkan.mythboundfighters-llSbL_7dt4t7sdU_TgToDw==/base.dm': No such file or directory
+12-24 20:59:27.863  2001  2001 D nativeloader: Configuring clns-7 for other apk /data/app/~~Xc5qhDO-RgW9_d97W9oeiQ==/tv.dukkan.mythboundfighters-llSbL_7dt4t7sdU_TgToDw==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~Xc5qhDO-RgW9_d97W9oeiQ==/tv.dukkan.mythboundfighters-llSbL_7dt4t7sdU_TgToDw==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/tv.dukkan.mythboundfighters
+12-24 20:59:27.864   549   577 I AppsFilter: interaction: PackageSetting{c95362e com.android.microdroid.empty_payload/10198} -> PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} BLOCKED
+12-24 20:59:27.882   898   950 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x0 checks=[{atype=dream independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null},{atype=home independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@da85a2f, appThread = android.app.IApplicationThread$Stub$Proxy@b82e83c, debugName = LauncherToDream }}
+12-24 20:59:27.882   898   950 V WindowManagerShell:  Checking filter Pair{{types=[] flags=0x0] notFlags=0x100 checks=[{atype=home independent=true modes=[OPEN,TO_FRONT] flags=NONE mustBeTask=false order=TOP topActivity=ComponentInfo{com.google.android.apps.nexuslauncher/com.google.android.apps.nexuslauncher.NexusLauncherActivity} launchCookie=null},{atype=standard independent=true modes=[CLOSE,TO_BACK] flags=NONE mustBeTask=false order=ANY topActivity=null launchCookie=null}]} RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@3e759c5, appThread = android.app.IApplicationThread$Stub$Proxy@a396f1a, debugName = QuickstepLaunchHome }}
+12-24 20:59:27.945   549   574 V WindowManager: Sent Transition (#4) createdAt=12-24 20:59:24.353 via request=TransitionRequestInfo { type = CLOSE, triggerTask = TaskInfo{userId=0 taskId=5 displayId=0 isRunning=false baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.HOME] flg=0x10800100 cmp=com.android.settings/.FallbackHome } baseActivity=null topActivity=null origActivity=null realActivity=ComponentInfo{com.android.settings/com.android.settings.FallbackHome} numActivities=0 lastActiveTime=25880 supportsMultiWindow=false resizeMode=0 isResizeable=false minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{58bcfc0 Task{95d4c9e #5 type=home A=1000:com.android.settings.FallbackHome}}} topActivityType=2 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=null launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=true isVisible=true isVisibleRequested=true isSleeping=false locusId=null displayAreaFeatureId=1 isTopActivityTransparent=false appCompatTaskInfo=AppCompatTaskInfo { topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= falseisLetterboxEducationEnabled= false isLetterboxDoubleTapEnabled= false topActivityEligibleForUserAspectRatioButton= false topActivityBoundsLetterboxed= false isFromLetterboxDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 isUserFullscreenOverrideEnabled=false isSystemFullscreenOverrideEnabled=false cameraCompatTaskInfo=CameraCompatTaskInfo { cameraCompatControlState=hidden freeformCameraCompatMode=inactive}}}, pipTask = null, remoteTransition = null, displayChange = null, flags = 0, debugId = 4 }
+12-24 20:59:27.945   549   576 E AppHibernationService: Package tv.dukkan.mythboundfighters is not installed for user 0
+12-24 20:59:27.945   549   574 V WindowManager:         {WCT{RemoteToken{a589d33 Task{75078f5 #8 type=standard A=10209:tv.dukkan.mythboundfighters}}} m=OPEN f=MOVE_TO_TOP leash=Surface(name=Task=8)/@0x1198ad5 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 1080, 2340) d=0 endFixedRotation=1 taskParent=-1}
+12-24 20:59:27.945   549   576 E AppHibernationService: Package tv.dukkan.mythboundfighters is not installed for any user
+12-24 20:59:27.945   549   576 E AppHibernationService: Package tv.dukkan.mythboundfighters is not installed for user 0
+12-24 20:59:27.945   549   576 E AppHibernationService: Package tv.dukkan.mythboundfighters is not installed for any user
+12-24 20:59:27.951  2001  2001 V ActivityThread: getPackageInfo() caused update to cached ApplicationInfo for package tv.dukkan.mythboundfighters
+12-24 20:59:28.013   898   950 V WindowManagerShell: Transition requested (#5): android.os.BinderProxy@28fe88 TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = DisplayChange { displayId = 0, startAbsBounds = Rect(0, 0 - 1080, 2340), endAbsBounds = Rect(0, 0 - 1080, 2340), startRotation = 0, endRotation = 0, physicalDisplayChanged = false }, flags = 0, debugId = 5 }
+12-24 20:59:28.214  2037  2037 E .localtransport: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:28.235  2001  2001 I WebViewFactory: Loading com.google.android.webview version 124.0.6367.219 (code 636771938)
+12-24 20:59:28.247  2001  2001 V ResourcesManager: The following library key has been added: ResourcesKey{ mHash=ee32862b mResDir=null mSplitDirs=[] mOverlayDirs=[/product/overlay/EmulationPixel5/EmulationPixel5Overlay.apk,/product/overlay/NavigationBarModeGestural/NavigationBarModeGesturalOverlay.apk] mLibDirs=[/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk,/data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk,/system_ext/framework/androidx.window.extensions.jar] mDisplayId=0 mOverrideConfig=v35 mCompatInfo={440dpi always-compat} mLoaders=[]}
+12-24 20:59:28.269  2001  2001 D nativeloader: Configuring clns-8 for other apk /data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/lib/x86_64:/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 20:59:28.279  2001  2001 D nativeloader: Configuring clns-9 for other apk /data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/lib/x86_64:/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{ca4fd5f com.android.cts.priv.ctsshim/10192} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{ded03ac com.google.android.youtube/10167} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{8112875 com.android.internal.display.cutout.emulation.corner/10000} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{920100a com.android.internal.display.cutout.emulation.double/10079} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{946107b com.google.android.googlequicksearchbox/10144} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{5fcae98 com.google.android.onetimeinitializer/10128} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{b58d6f1 com.google.android.ext.shared/10117} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{5b722d6 com.android.virtualmachine.res/10199} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{31b3957 com.android.managedprovisioning.auto_generated_rro_product__/10021} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e5a1c44 com.android.carrierconfig.auto_generated_rro_vendor__/10085} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{192f12d com.google.android.server.deviceconfig.resources/10200} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6da9662 com.android.systemui.emulation.pixel_3_xl/10043} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6b013f3 com.android.systemui.emulation.pixel_4_xl/10068} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{ffeb8b0 com.android.systemui.emulation.pixel_fold/10023} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3da7329 com.android.providers.telephony.auto_generated_characteristics_rro/10024} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{dcfb6ae com.android.simappdialog.auto_generated_rro_product__/10009} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3adfc4f com.android.htmlviewer/10115} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{80eafdc com.google.android.health.connect.backuprestore/10191} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{7fe18e5 com.android.systemui.auto_generated_rro_product__/10045} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{8e48fba com.google.android.apps.messaging/10133} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{f80e6b com.google.android.soundpicker/10164} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{fc4edc8 com.google.android.marvin.talkbackoverlay/10090} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{7fc5e61 com.google.android.configupdater/10137} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{b3bed86 com.android.internal.emulation.pixel_3a_xl/10020} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6872647 com.android.internal.emulation.pixel_6_pro/10064} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{71f1e74 com.android.internal.emulation.pixel_7_pro/10074} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{53f7f9d com.android.internal.emulation.pixel_8_pro/10047} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{5595c12 com.android.internal.emulation.pixel_9_pro/10011} BLOCKED
+12-24 20:59:28.282   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{905dfe3 com.android.internal.emulation.pixel_3a/10007} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e49ade0 com.android.internal.emulation.pixel_4a/10041} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3997899 com.android.internal.emulation.pixel_6a/10082} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a6d275e com.android.internal.emulation.pixel_7a/10073} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{32c973f com.android.internal.emulation.pixel_8a/10006} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{9cbc80c com.google.android.overlay.googlewebview/10049} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{8000555 com.google.android.apps.safetyhub/10129} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e605b6a com.google.android.hotspot2.osulogin/10202} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{8dd685b com.android.simappdialog/10120} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{d7358f8 com.android.internal.display.cutout.emulation.hole/10054} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{708a1d1 com.android.internal.display.cutout.emulation.tall/10003} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{8a0c436 com.android.internal.systemui.navbar.threebutton/10062} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{2f37 com.android.camera2/10157} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a010ca4 com.android.internal.ranchu.commonoverlay/10051} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{f248a0d com.android.systemui.auto_generated_rro_vendor__/10087} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{7acedc2 com.google.android.deskclock/10148} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{b1e87d3 com.android.internal.systemui.navbar.twobutton/10013} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{9944f10 com.google.android.as/10138} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a9cba09 com.google.android.gm/10158} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{160240e com.android.compos.payload/10194} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{1bfce2f com.android.systemui.emulation.pixel_3/10029} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6d74c3c com.android.systemui.emulation.pixel_4/10031} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{54dedc5 com.android.systemui.emulation.pixel_5/10069} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{bfe731a com.android.systemui.emulation.pixel_6/10040} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{2851e4b com.android.systemui.emulation.pixel_7/10032} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{aeaf028 com.android.systemui.emulation.pixel_8/10055} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{224a141 com.android.systemui.emulation.pixel_9/10034} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c00a6e6 com.android.printspooler/10126} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{b055427 com.google.android.connectivity.resources.goldfish.overlay/10086} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e12e6d4 com.android.dreams.basic/10114} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c59107d com.google.android.networkstack.tethering.emulator/10038} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{2a04b72 com.android.providers.settings.auto_generated_rro_product__/10084} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{1690bc3 com.google.android.as.oss/10134} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{7219c40 com.android.traceur.auto_generated_rro_product__/10028} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6b3779 com.android.internal.emulation.pixel_9_pro_fold/10056} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{923acbe com.google.android.devicelockcontroller/10185} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{bc6a11f com.google.android.dialer/10130} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{5a43c6c com.android.internal.emulation.pixel_3/10014} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{8ded235 com.android.internal.emulation.pixel_4/10057} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{4e9d6ca com.android.internal.emulation.pixel_5/10066} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{13e303b com.android.internal.emulation.pixel_6/10025} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{2ceb358 com.android.internal.emulation.pixel_7/10015} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{ab75cb1 com.android.internal.emulation.pixel_8/10030} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{369596 com.android.internal.emulation.pixel_9/10058} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{d59517 com.google.android.captiveportallogin/10119} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{527ad04 android.auto_generated_characteristics_rro/10050} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{db412ed com.google.android.appsearch.apk/10208} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3be7522 com.android.musicfx/10094} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a146bb3 com.google.android.apps.docs/10159} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{fd71044 com.google.android.apps.maps/10153} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{2f49570 com.google.android.markup/10150} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c4bf0e9 com.google.android.rkpdapp/10184} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{cf2c16e com.google.android.contacts/10163} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{360100f com.android.server.telecom.auto_generated_rro_product__/10039} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{f65989c com.android.phone.auto_generated_characteristics_rro/10016} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{769b2a5 com.google.android.overlay.googleconfig/10083} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{d0d867a com.android.chrome/10145} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a179e2b com.android.bips.auto_generated_rro_product__/10048} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e81a288 com.google.android.apps.customization.pixel/10149} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{9e7d421 com.google.android.tag/10098} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{cdd9046 com.google.android.overlay.permissioncontroller/10065} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{86ff207 com.google.android.partnersetup/10131} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{bd25f34 com.google.android.apps.wallpaper.nexus/10160} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{7cc915d com.google.android.apps.nexuslauncher/10178} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{1526ad2 com.android.theme.font.notoserifsource/10044} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{d0fa7a3 com.google.android.safetycenter.resources/10186} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{fd03aa0 com.android.internal.display.cutout.emulation.waterfall/10026} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{545e659 com.android.internal.systemui.navbar.transparent/10067} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{cc8621e com.google.android.connectivity.resources/10197} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6b1aff com.android.providers.contacts.auto_generated_rro_product__/10017} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e60cc com.google.android.feedback/10172} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{1658f15 com.google.android.printservice.recommendation/10121} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{914822a com.google.android.apps.photos/10168} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{dd26298 com.google.android.calendar/10162} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3e0681b com.google.android.documentsui/10096} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{626bdb8 com.android.systemui.emulation.pixel_3a_xl/10078} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{9d0791 com.android.systemui.emulation.pixel_6_pro/10053} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{65096f6 com.android.systemui.emulation.pixel_7_pro/10061} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6936af7 com.android.systemui.emulation.pixel_8_pro/10075} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{965fd64 com.android.systemui.emulation.pixel_9_pro/10035} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{2f98bcd com.android.carrierconfig.auto_generated_rro_product__/10004} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a672c82 com.android.devicediagnostics.auto_generated_rro_product__/10063} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c09bf93 com.android.providers.partnerbookmarks/10113} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{7378bd0 com.android.wallpaper.livepicker/10097} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{22017c9 com.android.providers.telephony.auto_generated_rro_product__/10033} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{d5f8ece com.android.phone.auto_generated_rro_vendor__/10089} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{86c1ef com.android.imsserviceentitlement/10139} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{65194fc com.android.internal.emulation.pixel_9_pro_xl/10022} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3096785 com.google.android.healthconnect.controller/10190} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e69c9da com.android.internal.emulation.pixel_2_xl/10005} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{7278e0b com.android.internal.emulation.pixel_3_xl/10080} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a104e8 com.android.internal.emulation.pixel_4_xl/10037} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{77df701 com.android.internal.emulation.pixel_fold/10019} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{daaa9a6 com.android.bookmarkprovider/10112} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{dbeffe7 com.google.android.overlay.pixelconfigcommon/10010} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{ff58794 com.android.systemui.accessibility.accessibilitymenu.auto_generated_rro_product__/10042} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{b52023d com.android.systemui.emulation.pixel_3a/10077} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6c7ba32 com.android.systemui.emulation.pixel_4a/10046} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{271b383 com.android.systemui.emulation.pixel_6a/10076} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{96d8900 com.android.systemui.emulation.pixel_7a/10081} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{9618539 com.android.systemui.emulation.pixel_8a/10071} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{833477e com.google.android.settings.intelligence/10142} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{a330cf8 com.google.android.projection.gearhead/10135} BLOCKED
+12-24 20:59:28.283   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{71204df com.google.android.uwb.resources/10204} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{58045d1 com.android.cts.ctsshim/10193} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3a2352c com.google.android.wifi.resources/10201} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{44c3bf5 com.google.android.wifi.dialog/10203} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3385d8a com.android.wallpaper/10177} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c95362e com.android.microdroid.empty_payload/10198} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e3c0ffb com.google.android.apps.wallpaper/10176} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{3937818 com.google.android.odad/10132} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{ef1a271 com.android.settings.auto_generated_rro_product__/10060} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c6c856 com.android.systemui.emulation.pixel_9_pro_xl/10027} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e31b0d7 com.android.companiondevicemanager.auto_generated_characteristics_rro/10059} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c53fdc4 com.android.internal.systemui.navbar.gestural/10012} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{acf4ad com.google.android.apps.youtube.music/10154} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{6ff13e2 com.android.bluetoothmidiservice/10116} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{5768373 com.android.storagemanager.auto_generated_rro_product__/10018} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{d753230 com.google.android.cellbroadcastreceiver/10205} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{1512ea9 com.android.phone.auto_generated_rro_product__/10008} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{b7e8c2e com.android.systemui.emulation.pixel_9_pro_fold/10036} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{d2be3cf android.auto_generated_rro_product__/10001} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c33415c com.google.android.inputmethod.latin/10152} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{8e50c65 android.auto_generated_rro_vendor__/10088} BLOCKED
+12-24 20:59:28.289   549  1815 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{e6b3d3a com.google.android.apps.restore/10136} BLOCKED
+12-24 20:59:28.358  2001  2001 D nativeloader: Load /data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk!/lib/x86_64/libmonochrome_64.so using ns clns-9 from class loader (caller=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk): ok
+12-24 20:59:28.404  2001  2001 D nativeloader: Load /system/lib64/libwebviewchromium_plat_support.so using ns clns-9 from class loader (caller=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk): ok
+12-24 20:59:28.438  2001  2080 I chromium: [1224/205928.428472:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-24 20:59:28.441  2001  2080 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tv.dukkan.mythboundfighters/app_webview/variations_seed_new"
+12-24 20:59:28.441  2001  2080 I chromium: [1224/205928.441408:INFO:variations_seed_loader.cc(66)] Failed to open file for reading.: No such file or directory (2)
+12-24 20:59:28.441  2001  2080 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tv.dukkan.mythboundfighters/app_webview/variations_seed"
+12-24 20:59:28.659   549   587 I ActivityManager: Start proc 2085:com.google.android.webview:webview_service/u0a151 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-24 20:59:28.719  2085  2085 I webview_service: Using CollectorTypeCMC GC.
+12-24 20:59:28.720  2085  2085 W webview_service: Unexpected CPU variant for x86: x86_64.
+12-24 20:59:28.720  2085  2085 W webview_service: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-24 20:59:28.723  2085  2085 E webview_service: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:28.728  2121  2121 E ocessService0:0: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:28.733  1481  1481 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-24 20:59:28.736   549   587 I ActivityManager: Start proc 2121:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {tv.dukkan.mythboundfighters/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 20:59:28.822  2121  2121 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 20:59:28.826  2085  2085 W webview_service: Entry not found
+12-24 20:59:28.843   898   898 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 20:59:28.857  2085  2085 D nativeloader: Configuring clns-7 for other apk /data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/lib/x86_64:/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.webview
+12-24 20:59:28.869  2085  2085 D nativeloader: Configuring clns-8 for other apk /data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/lib/x86_64:/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.webview
+12-24 20:59:28.890  2085  2085 I cr_WebViewApkApp: Launched version=124.0.6367.219 minSdkVersion=29 isBundle=false processName=com.google.android.webview:webview_service
+12-24 20:59:28.907  2001  2106 W chromium: [WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-24 20:59:29.030  2001  2001 D Capacitor: Starting BridgeActivity
+12-24 20:59:29.051  1481  1481 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-24 20:59:29.054  2001  2001 D Capacitor: Registering plugin instance: CapacitorCookies
+12-24 20:59:29.062  2001  2001 D Capacitor: Registering plugin instance: WebView
+12-24 20:59:29.062  1199  1199 I TopTaskTracker: onTaskMovedToFront: (moved taskInfo to front) taskId=8, baseIntent=Intent { flg=0x10000000 cmp=tv.dukkan.mythboundfighters/.MainActivity }
+12-24 20:59:29.063  2001  2001 D Capacitor: Registering plugin instance: CapacitorHttp
+12-24 20:59:29.066  2001  2001 D Capacitor: Registering plugin instance: SystemBars
+12-24 20:59:29.069  2001  2001 D Capacitor: Registering plugin instance: App
+12-24 20:59:29.085  1199  1244 D SessionCommitReceiver: Removing PromiseIcon for package: tv.dukkan.mythboundfighters, install reason: 0, alreadyAddedPromiseIcon: false
+12-24 20:59:29.088  1199  1248 E FileLog : 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 20:59:29.088  1199  1248 E FileLog : 	at libcore.io.Linux.open(Native Method)
+12-24 20:59:29.088  1199  1248 E FileLog : 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 20:59:29.088  1199  1248 E FileLog : 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 20:59:29.088  1199  1248 E FileLog : 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 20:59:29.088  1199  1248 E FileLog : 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 20:59:29.098  2001  2001 W Capacitor: Unable to read file at path public/plugins
+12-24 20:59:29.106  2001  2001 D Capacitor: Loading app at https://localhost
+12-24 20:59:29.156  2001  2001 D Capacitor: App started
+12-24 20:59:29.161  2001  2001 D Capacitor/AppPlugin: Firing change: true
+12-24 20:59:29.162  2001  2001 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-24 20:59:29.162  2001  2001 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-24 20:59:29.162  2001  2001 D Capacitor: App resumed
+12-24 20:59:29.206  2001  2103 D Capacitor: Handling local request: https://localhost/
+12-24 20:59:29.219  2121  2146 W chromium: [WARNING:runtime_features.cc(694)] SharedStorage for M118+ cannot be enabled in this configuration. Use --enable-features=SharedStorageAPI,SharedStorageAPIM118 in addition.
+12-24 20:59:29.220  2121  2146 W chromium: [WARNING:runtime_features.cc(730)] AttributionReportingCrossAppWeb cannot be enabled in this configuration. Use --enable-features=ConversionMeasurement,AttributionReportingCrossAppWeb in addition.
+12-24 20:59:29.225   549  1775 D CoreBackPreview: Window{3355007 u0 tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@f47661b, mPriority=0, mIsAnimationCallback=false}
+12-24 20:59:29.275  1064  1064 D CarrierSvcBindHelper: onPackageAdded: tv.dukkan.mythboundfighters
+12-24 20:59:29.301  1064  1277 D ImsResolver: maybeAddedImsService, packageName: tv.dukkan.mythboundfighters
+12-24 20:59:29.491   549   574 W ziparchive: Unable to open '/data/app/~~Xc5qhDO-RgW9_d97W9oeiQ==/tv.dukkan.mythboundfighters-llSbL_7dt4t7sdU_TgToDw==/base.dm': No such file or directory
+12-24 20:59:29.505   549   574 I ActivityTaskManager: Displayed tv.dukkan.mythboundfighters/.MainActivity for user 0: +2s399ms
+12-24 20:59:29.560  2001  2104 D Capacitor: Handling local request: https://localhost/three.min.js
+12-24 20:59:29.586  2001  2105 D Capacitor: Handling local request: https://localhost/reklam.js
+12-24 20:59:29.588  2001  2154 D Capacitor: Handling local request: https://localhost/satin.js
+12-24 20:59:29.589  2001  2106 D Capacitor: Handling local request: https://localhost/heykel.js
+12-24 20:59:29.589  2001  2100 D Capacitor: Handling local request: https://localhost/ses.js
+12-24 20:59:29.625  2121  2146 I chromium: [INFO:viewport_data.cc(133)] E2E_Used ViewportFitCover
+12-24 20:59:29.631  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:29.678  2001  2001 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 20:59:29.679  2001  2001 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 20:59:29.680  2001  2001 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 20:59:29.681  2001  2001 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 20:59:29.685  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:29.754   898   898 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 20:59:29.790  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:29.803  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:29.885   549   577 I BLASTSyncEngine: Unfinished container: Task{75078f5 #8 type=standard A=10209:tv.dukkan.mythboundfighters}
+12-24 20:59:29.886   549   577 I BLASTSyncEngine:   Window{8b67848 u0 Splash Screen tv.dukkan.mythboundfighters} DRAW_PENDING
+12-24 20:59:29.886   549   577 I BLASTSyncEngine:   Window{3355007 u0 tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity} HAS_DRAWN
+12-24 20:59:29.896   549   574 V WindowManager: Sent Transition (#5) createdAt=12-24 20:59:27.819 via request=TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = null, displayChange = DisplayChange { displayId = 0, startAbsBounds = Rect(0, 0 - 1080, 2340), endAbsBounds = Rect(0, 0 - 1080, 2340), startRotation = 0, endRotation = 0, physicalDisplayChanged = false }, flags = 0, debugId = 5 }
+12-24 20:59:29.897   549   574 V WindowManager:         {WCT{RemoteToken{a589d33 Task{75078f5 #8 type=standard A=10209:tv.dukkan.mythboundfighters}}} m=CHANGE f=NONE p=WCT{RemoteToken{12ff567 DefaultTaskDisplayArea@250489756}} leash=Surface(name=Task=8)/@0x1198ad5 sb=Rect(0, 0 - 1080, 2340) eb=Rect(0, 0 - 2340, 1080) d=0 r=0->1:0 taskParent=-1},
+12-24 20:59:29.947   898   950 V WindowManagerShell: Transition requested (#6): android.os.BinderProxy@34b5fc2 TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5111d3, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 6 }
+12-24 20:59:29.947   898   950 V WindowManagerShell: RemoteTransition directly requested for (#6) android.os.BinderProxy@34b5fc2: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@5111d3, appThread = null, debugName = null }
+12-24 20:59:29.992   549  1132 W InputManager-JNI: Input channel object '8b67848 Splash Screen tv.dukkan.mythboundfighters (client)' was disposed without first being removed with the input manager!
+12-24 20:59:30.073   549   814 W system_server: Core platform API violation: Llibcore/io/Memory;->pokeByte(JB)V from Lcom/android/wifi/x/com/google/protobuf/UnsafeUtil; using reflection
+12-24 20:59:30.077   549   814 W system_server: Core platform API violation: Llibcore/io/Memory;->peekByte(J)B from Lcom/android/wifi/x/com/google/protobuf/UnsafeUtil; using reflection
+12-24 20:59:30.079   549   814 W LastMileLogger: Failed to open free_buffer pseudo-file: /sys/kernel/debug/tracing/instances/wifi/free_buffer: open failed: ENOENT (No such file or directory)
+12-24 20:59:30.365  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:30.426   549   674 I ImeTracker: tv.dukkan.mythboundfighters:599d2b42: onRequestHide at ORIGIN_SERVER reason HIDE_UNSPECIFIED_WINDOW fromUser false
+12-24 20:59:30.455  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:30.508  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:30.537   549  1041 I ImeTracker: tv.dukkan.mythboundfighters:599d2b42: onFailed at PHASE_WM_HAS_IME_INSETS_CONTROL_TARGET
+12-24 20:59:30.546  1312  1312 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1986 onStartInput(EditorInfo{EditorInfo{packageName=tv.dukkan.mythboundfighters, inputType=0, inputTypeString=NULL, enableLearning=false, autoCorrection=false, autoComplete=false, imeOptions=12000000, privateImeOptions=null, actionName=UNSPECIFIED, actionLabel=null, initialSelStart=-1, initialSelEnd=-1, initialCapsMode=0, label=null, fieldId=0, fieldName=null, extras=null, hintText=null, hintLocales=[]}}, false)
+12-24 20:59:30.624   549  1041 W PackageConfigPersister: App-specific configuration not found for packageName: tv.dukkan.mythboundfighters and userId: 0
+12-24 20:59:30.634  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:30.809  2245  2245 E elockcontroller: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:30.862  2001  2233 W InteractionJankMonitor: Initializing without READ_DEVICE_CONFIG permission. enabled=true, interval=1, missedFrameThreshold=3, frameTimeThreshold=64, package=tv.dukkan.mythboundfighters
+12-24 20:59:31.059   549   574 V WindowManager: Sent Transition (#6) createdAt=12-24 20:59:29.498 via request=TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@4ca88b2, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 6 }
+12-24 20:59:31.087  2245  2245 D nativeloader:   com_android_tethering: libandroid_net_connectivity_com_android_net_module_util_jni.so:libcrypto.so:libframework-connectivity-jni.so:libframework-connectivity-tiramisu-jni.so:libmainlinecronet.121.0.6167.71.so:libservice-connectivity.so:libservice-thread-jni.so:libssl.so
+12-24 20:59:31.189  2001  2105 W thboundfighters: Long monitor contention with owner ThreadPoolForeg (2104) at java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get()(MimeMap.java:475) waiters=0 in java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get() for 1.586s
+12-24 20:59:31.192  2001  2104 D Capacitor: Handling local request: https://localhost/dovuscu.js
+12-24 20:59:31.194  2001  2104 D Capacitor: Handling local request: https://localhost/sahne.js
+12-24 20:59:31.204   898   950 V WindowManagerShell: Transition requested (#7): android.os.BinderProxy@a8ee6c1 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@36d3e66, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 7 }
+12-24 20:59:31.205   898   950 V WindowManagerShell: RemoteTransition directly requested for (#7) android.os.BinderProxy@a8ee6c1: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@36d3e66, appThread = null, debugName = null }
+12-24 20:59:31.220   549   574 V WindowManager: Sent Transition (#7) createdAt=12-24 20:59:31.030 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@477f036, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 7 }
+12-24 20:59:31.265   898   906 W ndroid.systemui: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Xc5qhDO-RgW9_d97W9oeiQ==/tv.dukkan.mythboundfighters-llSbL_7dt4t7sdU_TgToDw==/base.apk' with 1 weak references
+12-24 20:59:31.336  2291  2291 E gedprovisioning: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:31.631  2001  2100 W thboundfighters: Long monitor contention with owner ThreadPoolForeg (2104) at java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get()(MimeMap.java:475) waiters=1 in java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get() for 2.028s
+12-24 20:59:31.631  2001  2106 W thboundfighters: Long monitor contention with owner ThreadPoolForeg (2104) at java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get()(MimeMap.java:475) waiters=2 in java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get() for 2.016s
+12-24 20:59:31.631  2001  2154 W thboundfighters: Long monitor contention with owner ThreadPoolForeg (2104) at java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get()(MimeMap.java:475) waiters=3 in java.lang.Object libcore.content.type.MimeMap$MemoizingSupplier.get() for 2.016s
+12-24 20:59:31.670  1171  1435 I GmsActivityDetector: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 20:59:31.670  1171  1435 I GmsActivityDetector: 	at libcore.io.Linux.open(Native Method)
+12-24 20:59:31.670  1171  1435 I GmsActivityDetector: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 20:59:31.670  1171  1435 I GmsActivityDetector: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 20:59:31.670  1171  1435 I GmsActivityDetector: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 20:59:31.670  1171  1435 I GmsActivityDetector: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 20:59:32.104  2001  2105 D Capacitor: Handling local request: https://localhost/arka/fon0.webp
+12-24 20:59:32.115  2001  2106 D Capacitor: Handling local request: https://localhost/arka/fon1.webp
+12-24 20:59:32.116  2001  2154 D Capacitor: Handling local request: https://localhost/arka/fon2.webp
+12-24 20:59:32.117  2001  2105 D Capacitor: Handling local request: https://localhost/arka/fon3.webp
+12-24 20:59:32.117  2001  2104 D Capacitor: Handling local request: https://localhost/arka/fon4.webp
+12-24 20:59:32.125  2001  2100 D Capacitor: Handling local request: https://localhost/arka/fon5.webp
+12-24 20:59:32.381  2001  2001 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-24 20:59:32.448  2001  2001 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 75628339, pluginId: App, methodName: addListener
+12-24 20:59:32.459  2001  2001 V Capacitor: callback: 75628339, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-24 20:59:32.614   549   873 I SdkSandboxManager: No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10209, mPackageName='tv.dukkan.mythboundfighters, mAppProcessToken='null'}
+12-24 20:59:32.615   549   848 I AppWidgetServiceImpl: Updating package stopped masked state for uid 10209 package tv.dukkan.mythboundfighters isStopped false
+12-24 20:59:32.651   911   911 I SafetyLabelChangedBroadcastReceiver: received broadcast packageName: tv.dukkan.mythboundfighters, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-24 20:59:32.749   549   549 I AppsFilter: interaction: PackageSetting{c95362e com.android.microdroid.empty_payload/10198} -> PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} BLOCKED
+12-24 20:59:32.768  2341  2341 E ackageinstaller: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:32.980  2356  2356 E .apps.wallpaper: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:33.137  2121  2146 I chromium: [INFO:document_style_environment_variables.cc(104)] E2E_Used SafeAreaInsetBottom
+12-24 20:59:33.190   898   898 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 20:59:33.620  2387  2387 E externalstorage: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:33.736  2412  2412 E id.gms.unstable: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:34.004  1312  1989 W chromium: [1224/205934.004748:WARNING:dns_config_service_android.cc(81)] Failed to read DnsConfig.
+12-24 20:59:34.439   549   814 W LastMileLogger: Failed to stop event tracing: /sys/kernel/debug/tracing/instances/wifi/tracing_on: open failed: ENOENT (No such file or directory)
+12-24 20:59:34.439   549   814 W LastMileLogger: Failed to read event trace: /sys/kernel/debug/tracing/instances/wifi/trace
+12-24 20:59:34.602  1064  1064 D CarrierSvcBindHelper: onPackageModified: tv.dukkan.mythboundfighters
+12-24 20:59:34.651  2412  2412 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 20:59:34.656  1064  1277 D ImsResolver: maybeAddedImsService, packageName: tv.dukkan.mythboundfighters
+12-24 20:59:34.681   549   863 D ShortcutService: adding package: tv.dukkan.mythboundfighters userId0
+12-24 20:59:34.681   549   863 D ShortcutService: handlePackageAdded: tv.dukkan.mythboundfighters user=0
+12-24 20:59:34.681   549   863 D ShortcutService: rescanPackageIfNeeded 0@tv.dukkan.mythboundfighters, forceRescan=true , isNewApp=true
+12-24 20:59:34.681   549   863 D ShortcutService: Package tv.dukkan.mythboundfighters has 0 manifest shortcut(s), and 0 share target(s)
+12-24 20:59:34.681   549   863 D ShortcutService: changing package: tv.dukkan.mythboundfighters userId0
+12-24 20:59:34.681   549   863 D ShortcutService: handlePackageChanged: tv.dukkan.mythboundfighters user=0
+12-24 20:59:34.681   549   863 D ShortcutService: rescanPackageIfNeeded 0@tv.dukkan.mythboundfighters, forceRescan=true , isNewApp=true
+12-24 20:59:34.681   549   863 D ShortcutService: Package tv.dukkan.mythboundfighters has 0 manifest shortcut(s), and 0 share target(s)
+12-24 20:59:34.700   549   610 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{bb4c38 com.google.android.googlequicksearchbox/10144} BLOCKED
+12-24 20:59:34.701   549   610 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{9944f10 com.google.android.as/10138} BLOCKED
+12-24 20:59:34.701   549   610 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c48b411 com.google.android.partnersetup/10131} BLOCKED
+12-24 20:59:34.703   549   610 I AppsFilter: interaction: PackageSetting{79e45cf tv.dukkan.mythboundfighters/10209} -> PackageSetting{c33415c com.google.android.inputmethod.latin/10152} BLOCKED
+12-24 20:59:34.828  2455  2455 E d.carrierconfig: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:35.303  2412  2412 D nativeloader: Load /product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!/lib/x86_64/libconscrypt_gmscore_jni.so using ns product-clns-9 from class loader (caller=/product/priv-app/PrebuiltGmsCore/PrebuiltGmsCore.apk!classes3.dex): ok
+12-24 20:59:36.103  1551  2509 W oadcastreceiver: Core platform API violation: Llibcore/io/Memory;->pokeByte(JB)V from Lcom/google/protobuf/UnsafeUtil; using reflection
+12-24 20:59:36.103  1551  2509 W oadcastreceiver: Core platform API violation: Llibcore/io/Memory;->peekByte(J)B from Lcom/google/protobuf/UnsafeUtil; using reflection
+12-24 20:59:36.158  1171  2305 W .gms.persistent: Verification of org.chromium.net.ExperimentalCronetEngine org.chromium.net.impl.NativeCronetEngineBuilderImpl.build() took 119.383ms (209.41 bytecodes/s) (2856B approximate peak alloc)
+12-24 20:59:36.218  1481  1844 I AiAiAdaptiveAudio: AdaptiveAudio config updated, new config=AdaptiveAudioConfig{shouldEnableAdaptiveAudio=false, shouldBypassQprCheck=false, shouldLimitCalibration=true, shouldShowDebugNotification=false, userSettingDefaultValue=false, crashOnError=true, shouldShowPromoNotification=false, useSilenceDetectorStateBugFix=false}
+12-24 20:59:36.232  1370  2398 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-24 20:59:36.232  1370  2398 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-24 20:59:36.232  1370  2398 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-24 20:59:36.239   549   564 W system_server: ApkAssets: Deleting an ApkAssets object '<empty> and /data/app/~~Xc5qhDO-RgW9_d97W9oeiQ==/tv.dukkan.mythboundfighters-llSbL_7dt4t7sdU_TgToDw==/base.apk' with 1 weak references
+12-24 20:59:36.375  2516  2516 E .android.chrome: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:36.579  1199  1244 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 20:59:36.649  2412  2427 D nativeloader: Load /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.uncompressed.apk!/lib/x86_64/libcronet.126.0.6452.4.so using isolated ns clns-10 (caller=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.uncompressed.apk): ok
+12-24 20:59:37.003  2516  2584 D nativeloader: Load /data/app/~~X4hEGm_kFxU5DdeuKJmTTg==/com.android.chrome-R8UJORoKGfiHQ9SSapYnYw==/Chrome.apk!/lib/x86_64/libchromium_android_linker.so using ns clns-8 from class loader (caller=/data/app/~~X4hEGm_kFxU5DdeuKJmTTg==/com.android.chrome-R8UJORoKGfiHQ9SSapYnYw==/Chrome.apk): ok
+12-24 20:59:37.338  2001  2596 D ProfileInstaller: Installing profile for tv.dukkan.mythboundfighters
+12-24 20:59:37.386  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-24 20:59:37.386  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:269)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:272)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:194)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:261)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:563)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:447)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:943)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:81)
+12-24 20:59:37.393  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-24 20:59:37.405  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
+12-24 20:59:37.405  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
+12-24 20:59:37.405  1804  1804 D StrictMode: 	at libcore.io.BlockGuardOs.remove(BlockGuardOs.java:365)
+12-24 20:59:37.405  1804  1804 D StrictMode: 	at libcore.io.ForwardingOs.remove(ForwardingOs.java:673)
+12-24 20:59:37.428  2603  2603 E gs.intelligence: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:37.450  1171  2305 D nativeloader: Load /data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.uncompressed.apk!/lib/x86_64/libcronet.126.0.6452.4.so using isolated ns clns-10 (caller=/data/user_de/0/com.google.android.gms/app_chimera/m/00000001/CronetDynamite.uncompressed.apk): ok
+12-24 20:59:37.727   898   950 V WindowManagerShell: Transition requested (#8): android.os.BinderProxy@678a9d8 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a305131, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 8 }
+12-24 20:59:37.727   898   950 V WindowManagerShell: RemoteTransition directly requested for (#8) android.os.BinderProxy@678a9d8: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@a305131, appThread = null, debugName = null }
+12-24 20:59:37.831   549   574 V WindowManager: Sent Transition (#8) createdAt=12-24 20:59:37.492 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@cc4cc40, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 8 }
+12-24 20:59:37.843   898   950 V WindowManagerShell: Transition requested (#9): android.os.BinderProxy@c35b016 TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@586dd97, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 9 }
+12-24 20:59:37.843   898   950 V WindowManagerShell: RemoteTransition directly requested for (#9) android.os.BinderProxy@c35b016: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@586dd97, appThread = null, debugName = null }
+12-24 20:59:37.862   549   574 V WindowManager: Sent Transition (#9) createdAt=12-24 20:59:37.543 via request=TransitionRequestInfo { type = CHANGE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@6f482ed, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 9 }
+12-24 20:59:37.864  2603  2603 D nativeloader: InitLlndkLibrariesProduct: libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libRS.so:libandroid_net.so:libapexsupport.so:libbinder_ndk.so:libc.so:libcgrouprc.so:libclang_rt.asan-x86_64-android.so:libcom.android.tethering.connectivity_native.so:libdl.so:libft2.so:liblog.so:libm.so:libmediandk.so:libnativewindow.so:libneuralnetworks.so:libselinux.so:libsync.so:libvendorsupport.so:libvndksupport.so:libvulkan.so
+12-24 20:59:37.873   898   950 V WindowManagerShell: Transition requested (#10): android.os.BinderProxy@bba8b84 TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@107cf6d, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 10 }
+12-24 20:59:37.873   898   950 V WindowManagerShell: RemoteTransition directly requested for (#10) android.os.BinderProxy@bba8b84: RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@107cf6d, appThread = null, debugName = null }
+12-24 20:59:37.986   549   574 V WindowManager: Sent Transition (#10) createdAt=12-24 20:59:37.851 via request=TransitionRequestInfo { type = CLOSE, triggerTask = null, pipTask = null, remoteTransition = RemoteTransition { remoteTransition = android.window.IRemoteTransition$Stub$Proxy@f2e1ad2, appThread = null, debugName = null }, displayChange = null, flags = 0, debugId = 10 }
+12-24 20:59:38.257  1370  2394 W libc    : Access denied finding property "ro.hardware.chipname"
+12-24 20:59:38.422   549   587 I ActivityManager: Start proc 2682:com.google.android.webview:webview_apk/u0a151 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-24 20:59:38.540  2682  2682 I iew:webview_apk: Using CollectorTypeCMC GC.
+12-24 20:59:38.541  2682  2682 W iew:webview_apk: Unexpected CPU variant for x86: x86_64.
+12-24 20:59:38.541  2682  2682 W iew:webview_apk: Known variants: atom, sandybridge, silvermont, goldmont, goldmont-plus, goldmont-without-sha-xsaves, tremont, kabylake, default
+12-24 20:59:38.543  2682  2682 E iew:webview_apk: Not starting debugger since process cannot load the jdwp agent.
+12-24 20:59:38.875   549   648 W JobServiceContext: Sending onNetworkChanged for a job that isn't started. JobStatus{c5de3bc #u0a151/83 com.google.android.webview/org.chromium.android_webview.services.AwVariationsSeedFetcher u=0 s=10151 NET CHARGING READY}
+12-24 20:59:38.875   549   648 W JobServiceContext: Sending onNetworkChanged for a job that isn't started. JobStatus{98f6129 #u0a151/110 com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService u=0 s=10151 NET READY}
+12-24 20:59:39.014  2682  2682 W iew:webview_apk: Entry not found
+12-24 20:59:39.028  2682  2682 D nativeloader: Configuring clns-7 for other apk /data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk. target_sdk_version=34, uses_libraries=ALL, library_path=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/lib/x86_64:/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.webview
+12-24 20:59:39.108  2682  2682 D nativeloader: Configuring clns-8 for other apk /data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk. target_sdk_version=34, uses_libraries=, library_path=/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/lib/x86_64:/data/app/~~y5DH9rcZBB_uSQR5cC-Wxg==/com.google.android.webview-k9HAu7m6qsDN_XDM_okMyQ==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~lwAz4CDZIuQdiEAw5CbOsw==/com.google.android.trichromelibrary_636771938-9-kDpl3XS-Zk_J80tdggUg==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.webview
