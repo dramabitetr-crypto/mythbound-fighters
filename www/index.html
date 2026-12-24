@@ -29,10 +29,13 @@
     #joy { width: 130px !important; height: 130px !important; }
     #sol { left: calc(var(--sol) + 14px); } #sagK { right: calc(var(--sag) + 14px); }
     .tus { width: 62px !important; height: 62px !important; font-size: 10px !important; }
-    #durBtn { top: 6px !important; }
+    #durBtn { top: 6px !important; right: calc(var(--sag) + 8px) !important; width: 34px !important; height: 34px !important; }
+    #hud { padding-left: calc(var(--sol) + 48px) !important; padding-right: calc(var(--sag) + 48px) !important; }
+    #duelHud { padding-left: calc(var(--sol) + 50px) !important; padding-right: calc(var(--sag) + 50px) !important; } /* duraklat düğmesi rakibin resmini kapatmasın */
   }
   #sol { touch-action: none; }
   #sagK { display: grid; grid-template-columns: 78px 78px; grid-template-rows: 78px 78px; gap: 10px; touch-action: none; }
+  @media (orientation: landscape) { #sagK { grid-template-columns: 62px 62px; grid-template-rows: 62px 62px; gap: 14px; } } /* tuşlar derli toplu: dar ekranda rakibin üstüne gelmesin */
   .tus { width: 100%; height: 100%; border-radius: 20px; background: linear-gradient(#4b3778, #2c1f4c); border: 3px solid #6a51a8; box-shadow: 0 5px 0 #1a1030; display: flex; flex-direction: column; align-items: center; justify-content: center; font-weight: 900; font-size: 11px; letter-spacing: .3px; color: #e8dcff; gap: 2px; touch-action: none; }
   .tus canvas { width: 32px; height: 32px; pointer-events: none; }
   .tus span { pointer-events: none; }
@@ -204,7 +207,7 @@
 <script>/* Çok eski telefonlarda kutular arası boşluk çalışmaz; varsa "bosluksuz" sınıfı devreye girer */
 (function(){var d=document.createElement("div");d.style.cssText="display:flex;flex-direction:column;row-gap:1px;position:absolute";d.appendChild(document.createElement("i"));d.appendChild(document.createElement("i"));document.documentElement.appendChild(d);if(d.scrollHeight!==1)document.documentElement.classList.add("bosluksuz");d.remove();})();</script>
 </head>
-<body>
+<body class="menude">
 <div id="app">
   <div id="oyunKap">
     <canvas id="oyun"></canvas>
@@ -233,7 +236,7 @@
 <div class="ekran" id="eSonuc"></div>
 <div class="ekran" id="eVs"></div>
 <div id="superOrtu"><i></i><b></b></div>
-<div id="perde"><b></b></div>
+<div id="perde" class="acik"><b>MYTHBOUND FIGHTERS</b></div>
 <div class="ortu" id="ortu"><div class="pencere" id="pencere"></div></div>
 <div id="bildirim"></div>
 <div id="reklamDemo"><div id="reklamDemoYazi"></div><div style="font-size:14px;opacity:.6">DEMO</div></div>
@@ -579,6 +582,7 @@ function ekranaYansit(x, y, z = 0) { const v = R3.tmpV || (R3.tmpV = new THREE.V
 function ciz3D(dt) {
   if (!mac) return;
   const hk = mac.harita + (mac.mod === "duel" ? "d" : "");
+  if (R3.aktifHarita !== hk && !fonDurum[mac.harita] && performance.now() < 5000) return; // arka plan resmi gelene kadar bekle
   if (R3.aktifHarita !== hk || R3.macRef !== mac) { if (R3.aktifHarita !== hk) { sahneKur(mac.harita); R3.aktifHarita = hk; } else { for (const m of R3.modeller.values()) R3.sahne.remove(m.kok); R3.modeller.clear(); } R3.macRef = mac; }
   // dövüşçüler
   let yeniM = false; for (const f of mac.dovuscular) {
@@ -2096,7 +2100,7 @@ function vsEkrani(ay) {
   const ta = tarifBul({ h: a, oyuncu: true }), pa = portre3D(ta, JSON.stringify(ta), true), pb = portre3D(TARIF[b.id], b.id, true);
   e.innerHTML = `<div class="vsKap"><div class="vsKart sol"><img src="${pa}"><b>${a.ad}</b><small>${a.unvan[dil]}</small></div><div class="vsYazi">VS</div><div class="vsKart sag"><img src="${pb}"><b>${b.ad}</b><small>${b.unvan[dil]}</small></div></div>
     <div class="vsSahne">${DIYARLAR[ay.sahne].ad[dil]}${ay.mod === "arcade" ? " · " + T("arcade") + " " + (ay.arcadeSira + 1) + "/" + ARCADE_SIRA_UZ : ""}</div>`;
-  ekranAc("eVs"); setTimeout(() => vucutGeo(ta), 350); setTimeout(() => vucutGeo(TARIF[b.id]), 700); SES.gong(); SES.savur(true);
+  ekranAc("eVs"); setTimeout(() => { inceAyar("duel"); vucutGeo(ta); }, 350); setTimeout(() => { inceAyar("duel"); vucutGeo(TARIF[b.id]); }, 700); SES.gong(); SES.savur(true);
   setTimeout(() => { ekranKapat(); duelBaslat(ay); }, 1800);
 }
 let duelSecim = { p2: null, sahne: 0 };
@@ -2140,7 +2144,7 @@ document.addEventListener("visibilitychange", () => { if (document.hidden) { kay
 window.addEventListener("resize", () => setTimeout(boyutla, 50));
 window.addEventListener("scroll", () => { if (scrollX || scrollY) scrollTo(0, 0); }, { passive: true });
 $("app").addEventListener("touchmove", (e) => { if (e.cancelable) e.preventDefault(); }, { passive: false }); // dövüş sırasında parmak hareketi sayfayı oynatmaz
-r3Baslat(); boyutla(); menuAc();
+r3Baslat(); boyutla(); menuAc(); $("perde").classList.remove("acik");
 setTimeout(() => { if (gunlukDurum().alinabilir && S.ist.mac > 0) gunlukPencere(); }, 700);
 if (window.magaza) window.magaza.geriYukle().then((l) => l.forEach((id) => (id === "vip_pass" || id === "starter_pack") && urunVer(id, true)));
 requestAnimationFrame(dongu);

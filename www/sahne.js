@@ -41,7 +41,9 @@ const TEMA = [
   { gok: ["#050b20", "#10244a", "#2b5078", "#6f9cbc"], gunes: ["#f0f6ff", 0.8, 0.2, 24], uzak: ["#5f7f9f", "#8fa9c0", "#c0d2e0"], sis: "#7f9fb8", zemin: "#8fa5b8", derz: "#6f879c", isik: "#cfe2ff", hem: ["#9fbfe8", "#6a7f94"], golge: "#6aa8ff", gece: true },
   { gok: ["#140a28", "#3d1a48", "#8a3358", "#e27a68"], gunes: ["#ffd6b0", 0.5, 0.34, 78], uzak: ["#4f2a50", "#3a2444", "#2a1a34"], sis: "#a04c60", zemin: "#5e463e", derz: "#38282a", isik: "#ffc0a8", hem: ["#c898c8", "#5a3a3a"], golge: "#ff7aa8", gece: true }
 ];
-const _fonDepo = {};
+const _fonDepo = {}, fonDurum = {};
+/* Arka planlar önceden boyanmış resimlerdir (arka/fonN.webp, araclar/fon_uret.py). Boyama telefonda saniyeler alıyordu; resim açılamazsa eskisi gibi boyanır. */
+if (!window.FON_URET) TEMA.forEach((_, i) => { const m = new Image(); m.onload = () => { _fonDepo[i] = m; fonDurum[i] = true; }; m.onerror = () => { fonDurum[i] = true; }; m.src = "arka/fon" + i + ".webp"; });
 function fonBoya(hn) {
   if (_fonDepo[hn]) return _fonDepo[hn];
   const Z = TEMA[hn], W_ = 1280, H_ = 720, uf = H_ * 0.6, r = rastgele(hn * 611 + 17), c = kanvas(W_, H_), x = c.getContext("2d");
@@ -99,7 +101,7 @@ function sahneKur(hn) {
     // dövüş halkası ve çevre kordonu
     const hal = new THREE.Mesh(new THREE.RingGeometry(3.05, 3.17, 72), new THREE.MeshBasicMaterial({ color: HEYKEL.renk(Z.isik), transparent: true, opacity: 0.28, depthWrite: false })); hal.rotation.x = -Math.PI / 2; hal.position.set(0, ust + 0.006, 0); hal.scale.set(2.2, 1, 1); g.add(hal);
     const L = [], bt = hn === 5 ? "#8c2426" : hn === 2 ? "#e2d8c2" : hn === 4 ? "#4a5a6a" : "#5e4630"; for (let i = -7; i <= 7; i++) { L.push({ t: "c", a: [i * 2.1, 0, 0], b: [i * 2.1, 0.62, 0], r1: 0.07, r2: 0.055, r: bt, k: 0.02 }, { t: "k", c: [i * 2.1, 0.68, 0], y: [0.09, 0.07, 0.09], r: "#c9a24a", k: 0.01 }); if (i < 7) L.push({ t: "c", a: [i * 2.1, 0.52, 0], b: [i * 2.1 + 1.05, 0.38, 0], r1: 0.036, r2: 0.036, r: "#a03028", k: 0.004 }, { t: "c", a: [i * 2.1 + 1.05, 0.38, 0], b: [i * 2.1 + 2.1, 0.52, 0], r1: 0.036, r2: 0.036, r: "#a03028", k: 0.004 }); }
-    if (!geoDepo["kord" + bt]) geoDepo["kord" + bt] = HEYKEL.yont(L, { hucre: 0.036, ao: 0 }); const ko = new THREE.Mesh(geoDepo["kord" + bt], HEYKEL.malzeme("sert", 0.55, 0.7)); ko.position.set(0, ust, -3.4); ko.castShadow = true; g.add(ko);
+    window.HEYKEL_INCE = 1; if (!geoDepo["kord" + bt]) geoDepo["kord" + bt] = HEYKEL.yont(L, { hucre: 0.036, ao: 0 }); const ko = new THREE.Mesh(geoDepo["kord" + bt], HEYKEL.malzeme("sert", 0.55, 0.7)); ko.position.set(0, ust, -3.4); ko.castShadow = true; g.add(ko);
   } else {
     const dk = zeminDokulari(hn), L = (o) => new THREE.MeshStandardMaterial(Object.assign({ roughness: 0.9 }, o));
     for (const [x1, x2, y] of M.kalin) { const w = (x2 - x1) / U, tp = Y3(y), alt = -8, h = tp - alt, d = 4.4, yn = L({ map: tekrarli(dk.yan, w / 2, h / 2) }), b = new THREE.Mesh(R3.geo.kutu, [L({ map: tekrarli(dk.yan, d / 2, h / 2) }), L({ map: tekrarli(dk.yan, d / 2, h / 2) }), L({ map: tekrarli(dk.ust, w / 2, d / 2) }), yn, yn, yn]); b.scale.set(w, h, d); b.position.set(X3(x1) + w / 2, alt + h / 2, -1.2); b.receiveShadow = true; g.add(b);

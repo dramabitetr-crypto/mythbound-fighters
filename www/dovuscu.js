@@ -56,8 +56,11 @@ function iskelet(k, kadin) {
   return { g, O };
 }
 const geoDepo = {};
+/* Ayrıntı düzeyi: arenada karakterler ekranda küçüktür, kaba ağ yeter; telefon modelleri çok daha hızlı kurar ve oyun daha akıcı çalışır. Bire bir dövüşte karakter büyük olduğu için ağ incedir. */
+const INCE = { arena: 1.9, duel: 1.3, portre: 1.2 };
+const ince = () => window.HEYKEL_INCE || 1, inceAyar = (d) => { window.HEYKEL_INCE = INCE[d]; };
 function vucutGeo(t) {
-  const an = JSON.stringify(t); if (geoDepo[an]) return geoDepo[an];
+  const an = JSON.stringify(t) + "@" + ince(); if (geoDepo[an]) return geoDepo[an];
   const k = t.kas || 1, kd = !!t.kadin, { g, O } = iskelet(k, kd), ten = t.ten, ex = t.ekstra || [];
   for (const [s, a] of [[-1, "L"], [1, "R"]]) { O["omuz" + a].rotation.z = s * 0.85; O["uyluk" + a].rotation.z = s * 0.14; O["dirsek" + a].rotation.x = -0.25; }
   g.updateMatrixWorld(true);
@@ -218,7 +221,7 @@ function vucutYap(t, isaretRenk) {
   const sark = [];
   const sarkan = (eb, x, y, z, geo, m, agir) => { const s = new THREE.Group(); s.position.set(x, y, z); eb.add(s); sert(geo, m, s); sark.push({ g: s, v: 0, a: 0, agir }); };
   const kumR = HEYKEL.malzeme("kumasR", 0.9, 0.5), sr = t.sac.renk;
-  const zin = (an, L, h) => geoDepo[an] || (geoDepo[an] = HEYKEL.yont(L, { hucre: h, ao: 0 }));
+  const zin = (ad, L, h) => { const an = ad + "@" + ince(); return geoDepo[an] || (geoDepo[an] = HEYKEL.yont(L, { hucre: h, ao: 0 })); };
   if (t.sac.tip === "orgu") { const L = []; for (let i = 0; i < 9; i++) L.push({ t: "k", c: [(i % 2 ? 1 : -1) * 0.005, -0.012 - i * 0.028, 0], y: [0.0165 - i * 0.0006, 0.02, 0.015], d: [0, 0, (i % 2 ? 1 : -1) * 0.5], r: sr, k: 0.003 }); L.push({ t: "c", a: [0, -0.26, 0], b: [0, -0.3, 0], r1: 0.01, r2: 0.003, r: "#d9b25a", k: 0.002 }); sarkan(O.kafa, 0, -0.01, -0.098, zin("orgu" + sr, L, 0.006), sertM, 1); }
   if (t.sac.tip === "atkuyrugu") { const L = []; for (let i = 0; i < 7; i++) { const x = (i - 3) * 0.006; L.push({ t: "c", a: [x * 0.5, 0, 0], b: [x * 1.6, -0.12, -0.01 + (i % 2) * 0.012], r1: 0.012, r2: 0.013, r: sr, k: 0.006 }, { t: "c", a: [x * 1.6, -0.12, -0.01 + (i % 2) * 0.012], b: [x * 0.8, -0.215 - (i % 3) * 0.012, 0.0], r1: 0.013, r2: 0.003, r: sr, k: 0.006 }); } sarkan(O.kafa, 0, 0.05, -0.105, zin("atk" + sr, L, 0.0062), sertM, 0.8); }
   if (t.sac.tip === "rasta") { const L = []; for (let i = 0; i < 11; i++) { const a = -1.5 + i * 0.3; L.push({ t: "c", a: [Math.sin(a) * 0.028, 0, 0], b: [Math.sin(a) * 0.07, -0.17 - Math.cos(a) * 0.05, -0.02 * Math.cos(a) - (i % 2) * 0.016], r1: 0.0088, r2: 0.0074, r: i % 4 === 1 ? "#4a2e1c" : sr, k: 0.002, kir: 0.001 }); } sarkan(O.kafa, 0, 0.035, -0.085, zin("rasta" + sr, L, 0.0062), sertM, 0.9); }
@@ -235,7 +238,7 @@ const gozOnb = {};
 function gozMat(r, parla) { const k = r + (parla ? 1 : 0); return gozOnb[k] || (gozOnb[k] = parla ? new THREE.MeshBasicMaterial({ color: HEYKEL.renk(r) }) : new THREE.MeshStandardMaterial({ color: HEYKEL.renk(r), roughness: 0.25 })); }
 let _isik = null;
 function isikDoku() { if (_isik) return _isik; const c = kanvas(64, 64), x = c.getContext("2d"), g = x.createRadialGradient(32, 32, 0, 32, 32, 32); g.addColorStop(0, "rgba(255,255,255,1)"); g.addColorStop(0.25, "rgba(255,255,255,.65)"); g.addColorStop(1, "rgba(255,255,255,0)"); x.fillStyle = g; x.fillRect(0, 0, 64, 64); return _isik = new THREE.CanvasTexture(c); }
-function dovuscu3D(f) { const m = vucutYap(tarifBul(f), f.renk); if (f.olcek && f.olcek !== 1) m.kok.scale.setScalar(f.olcek); R3.sahne.add(m.kok); return m; }
+function dovuscu3D(f) { inceAyar(mac && mac.mod === "duel" ? "duel" : "arena"); const m = vucutYap(tarifBul(f), f.renk); if (f.olcek && f.olcek !== 1) m.kok.scale.setScalar(f.olcek); R3.sahne.add(m.kok); return m; }
 
 /* ================================================================
    HAREKET — poz tabanlı: hazırlık → vuruş → geri toplanma
@@ -404,7 +407,7 @@ function portre3D(t, anahtar, tam) {
     if (!portreR) { const c = document.createElement("canvas"); portreR = { r: new THREE.WebGLRenderer({ canvas: c, alpha: true, antialias: true, preserveDrawingBuffer: true }), s: new THREE.Scene(), k: new THREE.PerspectiveCamera(20, 1, 0.1, 20), c }; portreR.r.outputEncoding = THREE.sRGBEncoding; portreR.r.toneMapping = THREE.ACESFilmicToneMapping; portreR.r.toneMappingExposure = 0.62;
       portreR.s.add(new THREE.HemisphereLight(0xdfe6ff, 0x5a4038, 0.95)); const d = new THREE.DirectionalLight(0xfff0dc, 2.3); d.position.set(2, 3, 3.4); portreR.s.add(d); const a = new THREE.DirectionalLight(0x7a9cff, 1.5); a.position.set(-3, 1.6, -2.4); portreR.s.add(a); }
     portreR.r.setSize(W_, H_, false); portreR.k.aspect = W_ / H_; portreR.k.updateProjectionMatrix();
-    const m = vucutYap(t, "#ffffff"), O = m.O, idk = Object.keys(TARIF).find((i) => TARIF[i].kas === t.kas && TARIF[i].ten === t.ten), P = Object.assign({}, POZ0, DURUS[idk] || {}); m.isaret.visible = false; m.g.rotation.y = 0.55;
+    inceAyar("portre"); const m = vucutYap(t, "#ffffff"), O = m.O, idk = Object.keys(TARIF).find((i) => TARIF[i].kas === t.kas && TARIF[i].ten === t.ten), P = Object.assign({}, POZ0, DURUS[idk] || {}); m.isaret.visible = false; m.g.rotation.y = 0.55;
     O.omuzL.rotation.set(...P.oL); O.omuzR.rotation.set(...P.oR); O.dirsekL.rotation.x = P.dL; O.dirsekR.rotation.x = P.dR; O.uylukL.rotation.set(...P.kL); O.uylukR.rotation.set(...P.kR); O.dizL.rotation.x = P.zL; O.dizR.rotation.x = P.zR; O.gogus.rotation.set(-P.gx * 0.5, P.gy * 0.3, 0); O.govde.rotation.x = -P.gx * 0.5; O.kafa.rotation.y = -0.35; O.kafa.rotation.x = P.gx * 0.8;
     portreR.s.add(m.kok); m.kok.updateMatrixWorld(true); const b = new THREE.Vector3().setFromMatrixPosition(O.kafa.matrixWorld);
     if (tam) { portreR.k.position.set(b.x * 0.5, b.y - 0.2, 2.3); portreR.k.lookAt(b.x * 0.5, b.y - 0.24, 0); } else { portreR.k.position.set(b.x + 0.05, b.y + 0.04, b.z + 1.12); portreR.k.lookAt(b.x, b.y - 0.045, b.z); }
