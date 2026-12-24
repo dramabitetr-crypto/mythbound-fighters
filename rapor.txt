@@ -1,0 +1,28 @@
+cihaz sdk_gphone64_x86_64 16 Physical size: 1080x2340
+webview Current WebView package (name, version): (com.google.android.webview, 133.0.6943.137)
+Starting: Intent { cmp=tv.dukkan.mythboundfighters/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.mythboundfighters/.MainActivity TotalTime: 4081 WaitTime: 4264 Complete 
+süreç 2134
+çıkış bilgisi ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+
+web görünümleri ["https://localhost/"]
+web alanı [66,1080.75,1080.75,"0px"] [802,393,2.75,"en","menude","Chrome/133.0.6943.137","0px",""]
+tam ekran bilgisi kapatıldı
+web görünümü ["136","0","2340","1080"]
+yeniden başlatma ["configuration_changed: 536894968","configuration_changed: 512","configuration_changed: 268468224","wm_on_destroy_called: [193692495,com.google.android.googlesdksetup.DefaultActivity,performDestroy,0]","configuration_changed: -2147483648","wm_relaunch_resume_activity: [0,188514070,6,com.google.android.apps.nexuslauncher/.NexusLauncherActivity,80000000]","configuration_changed: 3","wm_on_destroy_called: [188514070,com.google.android.apps.nexuslauncher.NexusLauncherActivity,performDestroy,0]","configuration_changed: -2147483648","wm_relaunch_resume_activity: [0,188514070,6,com.google.android.apps.nexuslauncher/.NexusLauncherActivity,80000000]","configuration_changed: 536872064","wm_on_destroy_called: [188514070,com.google.android.apps.nexuslauncher.NexusLauncherActivity,performDestroy,0]"]
+sınıf  [null,true,0]
+dokunarak başladı macera
+mod ["macera","savas",2]
+tuş yerleri {"joy":[217.25,869.2500076293945,178.75],"zipla":[2082.250015258789,962.7500076293945,85.25],"yumruk":[1873.250015258789,962.7500076293945,85.25],"tekme":[2082.250015258789,753.7500076293945,85.25]}
+örnek 72 zemin çizgisi 0.752 0.755 ayak en alt 1.288 baş en üst -0.171 sayfa kayması 0
+durumlar ["savas"]
+web görünümü ["136","0","2340","1080"]
+yan ölçü [802,393,393.0909118652344,0] [0.754,1.287,1.133,0,0,0,"bitti"]
+web görünümü ["136","0","2340","1080"]
+kare hızı 6.8
+geri ["savas",["eMenu"]]
+duel ["duel",0]
+çökme 0 0
+konsol []
+bellek TOTAL   121474    45940    14952    23890   236036    49309    40285     5390
+süre 156885
