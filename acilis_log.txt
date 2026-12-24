@@ -1,0 +1,162 @@
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{513b298 com.google.android.youtube/10147} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{35d8af1 com.google.android.googlequicksearchbox/10123} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{68fc6d6 com.google.android.apps.messaging/10146} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{9510d57 com.google.android.gm/10133} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{1dd6044 com.google.android.setupwizard/10113} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{72ee52d com.google.android.apps.wellbeing/10114} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{6997a62 com.google.android.apps.youtube.music/10137} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{c6f27f3 com.google.android.cellbroadcastreceiver/10159} BLOCKED
+12-24 20:30:20.626   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{2723cb0 com.google.android.inputmethod.latin/10132} BLOCKED
+12-24 20:30:21.251   707   707 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 20:30:21.689   724  2537 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-24 20:30:21.689   724  2537 E BackupHelper: 	at libcore.io.Linux.open(Native Method)
+12-24 20:30:21.689   724  2537 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:21.689   724  2537 E BackupHelper: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-24 20:30:21.689   724  2537 E BackupHelper: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:21.689   724  2537 E BackupHelper: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-24 20:30:21.962   707   707 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 20:30:23.012  1638  1638 I MediaProvider: Invalidating LocalCallingIdentity cache for package tv.dukkan.mythboundfighters. Reason: package android.intent.action.PACKAGE_ADDED
+12-24 20:30:23.014   685   685 D AvrcpMediaPlayerList: Name of package changed: tv.dukkan.mythboundfighters
+12-24 20:30:23.054  1655  1655 I GsaVoiceInteractionSrv: O received Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 (has extras) }
+12-24 20:30:25.513   707   707 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 20:30:25.535  1933  2256 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:249)
+12-24 20:30:25.535  1933  2256 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:25.535  1933  2256 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-24 20:30:25.535  1933  2256 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:174)
+12-24 20:30:25.535  1933  2256 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:106)
+12-24 20:30:25.535  1933  2256 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:481)
+12-24 20:30:25.610  1933  2256 D StrictMode: 	at libcore.io.BlockGuardOs.read(BlockGuardOs.java:304)
+12-24 20:30:25.610  1933  2256 D StrictMode: 	at libcore.io.ForwardingOs.read(ForwardingOs.java:176)
+12-24 20:30:25.610  1933  2256 D StrictMode: 	at libcore.io.IoBridge.read(IoBridge.java:509)
+12-24 20:30:26.597   495   630 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=tv.dukkan.mythboundfighters/.MainActivity} from uid 2000
+12-24 20:30:26.616   495   536 I ActivityManager: Start proc 2799:tv.dukkan.mythboundfighters/u0a167 for pre-top-activity {tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 20:30:26.973  1951  2138 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-24 20:30:26.973  1951  2138 I FA      : To enable faster debug mode event logging run:
+12-24 20:30:26.973  1951  2138 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.youtube.music
+12-24 20:30:28.027  1933  2847 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-24 20:30:28.229  1933  2847 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-24 20:30:28.230  1933  2847 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-24 20:30:28.230  2799  2799 I WebViewFactory: Loading com.google.android.webview version 83.0.4103.106 (code 410410686)
+12-24 20:30:28.236  2799  2799 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-24 20:30:28.253  2799  2799 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86_64:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86_64:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86_64:/product/lib64:/system/product/lib64
+12-24 20:30:28.450   495   536 I ActivityManager: Start proc 2881:com.google.android.webview:webview_service/u0a144 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-24 20:30:28.478  2881  2881 W webview_servic: Unexpected CPU variant for X86 using defaults: x86_64
+12-24 20:30:28.527  2881  2881 I webview_servic: The ClassLoaderContext is a special shared library.
+12-24 20:30:28.527  2881  2881 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-24 20:30:28.527  2881  2881 I webview_servic: The ClassLoaderContext is a special shared library.
+12-24 20:30:28.527  2881  2881 D nativeloader: classloader namespace configured for unbundled product apk. library_path=/product/app/WebViewGoogle/lib/x86:/product/app/WebViewGoogle/WebViewGoogle.apk!/lib/x86:/product/app/TrichromeLibrary/TrichromeLibrary.apk!/lib/x86:/product/lib:/system/product/lib
+12-24 20:30:28.543  1711  2238 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-24 20:30:28.543  1711  2238 I FA      : To enable faster debug mode event logging run:
+12-24 20:30:28.543  1711  2238 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.messaging
+12-24 20:30:28.558   495   536 I ActivityManager: Start proc 2913:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {tv.dukkan.mythboundfighters/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 20:30:28.575  2799  2799 E chromium: [ERROR:filesystem_posix.cc(62)] mkdir /data/user/0/tv.dukkan.mythboundfighters/cache/WebView/Crashpad: No such file or directory (2)
+12-24 20:30:28.595  2799  2799 I TetheringManager: registerTetheringEventCallback:tv.dukkan.mythboundfighters
+12-24 20:30:28.641  2799  2946 W chromium: [WARNING:dns_config_service_posix.cc(341)] Failed to read DnsConfig.
+12-24 20:30:28.662  2799  2799 D Capacitor: Starting BridgeActivity
+12-24 20:30:28.685  2799  2799 D Capacitor: Registering plugin instance: CapacitorCookies
+12-24 20:30:28.688  2799  2799 D Capacitor: Registering plugin instance: WebView
+12-24 20:30:28.690  2799  2799 D Capacitor: Registering plugin instance: CapacitorHttp
+12-24 20:30:28.691  2799  2799 D Capacitor: Registering plugin instance: SystemBars
+12-24 20:30:28.692  2799  2799 D Capacitor: Registering plugin instance: App
+12-24 20:30:28.701  2799  2799 W Capacitor: Unable to read file at path public/plugins
+12-24 20:30:28.703  2799  2799 D Capacitor: Loading app at https://localhost
+12-24 20:30:28.906  2905  2905 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-24 20:30:28.907  2905  2905 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-24 20:30:29.222  2799  2799 D Capacitor: App started
+12-24 20:30:29.233  2799  2799 D Capacitor/AppPlugin: Firing change: true
+12-24 20:30:29.233  2799  2799 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-24 20:30:29.233  2799  2799 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-24 20:30:29.233  2799  2799 D Capacitor: App resumed
+12-24 20:30:29.337  2799  2946 D Capacitor: Handling local request: https://localhost/
+12-24 20:30:31.519  2799  2799 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-24 20:30:31.520  2799  2799 I chatty  : uid=10167(tv.dukkan.mythboundfighters) identical 6 lines
+12-24 20:30:31.520  2799  2799 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read property 'style' of null
+12-24 20:30:31.614   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{513b298 com.google.android.youtube/10147} BLOCKED
+12-24 20:30:31.614   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{9510d57 com.google.android.gm/10133} BLOCKED
+12-24 20:30:31.614   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{fbc4072 com.google.android.partnersetup/10116} BLOCKED
+12-24 20:30:31.614   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{6997a62 com.google.android.apps.youtube.music/10137} BLOCKED
+12-24 20:30:31.764  2799  2947 D Capacitor: Handling local request: https://localhost/three.min.js
+12-24 20:30:31.765  2799  2946 D Capacitor: Handling local request: https://localhost/reklam.js
+12-24 20:30:31.766  2799  2934 D Capacitor: Handling local request: https://localhost/satin.js
+12-24 20:30:31.767  2799  2949 D Capacitor: Handling local request: https://localhost/heykel.js
+12-24 20:30:31.768  2799  2944 D Capacitor: Handling local request: https://localhost/ses.js
+12-24 20:30:31.770  2799  2956 D Capacitor: Handling local request: https://localhost/dovuscu.js
+12-24 20:30:31.781  2799  2946 D Capacitor: Handling local request: https://localhost/sahne.js
+12-24 20:30:32.278  2799  2947 D Capacitor: Handling local request: https://localhost/arka/fon0.webp
+12-24 20:30:32.279  2799  2946 D Capacitor: Handling local request: https://localhost/arka/fon1.webp
+12-24 20:30:32.279  2799  2934 D Capacitor: Handling local request: https://localhost/arka/fon2.webp
+12-24 20:30:32.280  2799  2949 D Capacitor: Handling local request: https://localhost/arka/fon3.webp
+12-24 20:30:32.280  2799  2934 D Capacitor: Handling local request: https://localhost/arka/fon4.webp
+12-24 20:30:32.281  2799  2949 D Capacitor: Handling local request: https://localhost/arka/fon5.webp
+12-24 20:30:32.310  2020  2373 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-24 20:30:32.310  2020  2373 I FA      : To enable faster debug mode event logging run:
+12-24 20:30:32.310  2020  2373 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.youtube
+12-24 20:30:32.362   419   419 E libc    : The property "ro.build.fingerprint" has a value with length 92 that is too large for __system_property_get()/__system_property_read(); use __system_property_read_callback() instead.
+12-24 20:30:32.895  2799  2799 I Capacitor/Console: File: https://localhost/ - Line 342 - Msg: [object Object]
+12-24 20:30:32.896  2799  2799 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 18235161, pluginId: App, methodName: addListener
+12-24 20:30:32.897  2799  2799 V Capacitor: callback: 18235161, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-24 20:30:33.091   427  2807 I iorapd  : Perfetto TraceBuffer saved to file: /data/misc/iorapd/tv.dukkan.mythboundfighters/10/tv.dukkan.mythboundfighters.MainActivity/raw_traces/1798144233090229202.perfetto_trace.pb
+12-24 20:30:33.536   495   637 W FileUtils: 	at libcore.io.Linux.chmod(Native Method)
+12-24 20:30:33.536   495   637 W FileUtils: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:85)
+12-24 20:30:33.536   495   637 W FileUtils: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:80)
+12-24 20:30:33.776  2905  2964 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 20:30:33.776  2905  2964 E libc    : Access denied finding property "service.adb.tls.port"
+12-24 20:30:34.785  3169  3192 I BugleRcsEngine: [58] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-24 20:30:34.825  1512  3275 I PeopleInitIntentOp: Not initializing debuggability
+12-24 20:30:34.852  2799  3286 D ProfileInstaller: Installing profile for tv.dukkan.mythboundfighters
+12-24 20:30:35.802  3169  3192 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-24 20:30:35.802  3169  3192 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+12-24 20:30:35.802  3169  3192 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:35.802  3169  3192 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-24 20:30:35.802  3169  3192 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:35.802  3169  3192 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-24 20:30:35.902  1137  3300 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 20:30:35.914  1137  3300 W GCM     : Unexpected forwarded intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 cmp=com.google.android.gms/.chimera.PersistentIntentOperationService (has extras) }
+12-24 20:30:35.941   495  1364 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 (has extras) } to com.google.android.packageinstaller/com.android.packageinstaller.PackageInstalledReceiver
+12-24 20:30:35.941   495   535 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 (has extras) } to com.google.android.gms/.games.chimera.GamesSystemBroadcastReceiverProxy
+12-24 20:30:35.941   495   535 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 (has extras) } to com.google.android.gms/.gass.chimera.PackageChangeBroadcastReceiver
+12-24 20:30:35.941   495   535 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 (has extras) } to com.google.android.gms/.chimera.GmsIntentOperationService$PersistentTrustedReceiver
+12-24 20:30:35.941   495   535 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 (has extras) } to com.google.android.googlequicksearchbox/com.google.android.apps.gsa.googlequicksearchbox.GelStubAppWatcher
+12-24 20:30:35.941   495   535 W BroadcastQueue: Background execution not allowed: receiving Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 (has extras) } to com.google.android.ims/.receivers.RcsAutoStartReceiver
+12-24 20:30:36.381  1933  2256 W earchbox:searc: Long monitor contention with owner BG Thread #2 (2257) at void org.chromium.net.impl.CronetUrlRequest.start()(SourceFile:125) waiters=0 in void org.chromium.net.impl.u.run() for 175ms
+12-24 20:30:37.109  1512  2121 I FontsPackageChangeOp: Package tv.dukkan.mythboundfighters has no metadata
+12-24 20:30:37.111  1512  3273 I ChromeSync: [Sync,SyncIntentOperation] Handling the intent: Intent { act=android.intent.action.PACKAGE_ADDED dat=package:tv.dukkan.mythboundfighters flg=0x4000010 cmp=com.google.android.gms/.chimera.GmsIntentOperationService (has extras) }.
+12-24 20:30:37.482  3169  3395 I BugleRcsEngine: [101] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-24 20:30:38.328  1512  3273 I ChromeSync: [Persistence,AffiliationManager] One of affiliation or grouping data for android://XX9V9oxyGe5sVk7PaC5EDKhtS3JHsXpZ21-zYq4KSxty6r_7vzQuNJXGT6f2gKv4fZSNhozqzgyj9l4nPKqz_Q==@tv.dukkan.mythboundfighters/ was not found. Marking affiliation data as stale...
+12-24 20:30:41.903   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{68fc6d6 com.google.android.apps.messaging/10146} BLOCKED
+12-24 20:30:41.974  3169  3514 I BugleRcsEngine: [118] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-24 20:30:43.428  3169  3514 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-24 20:30:43.428  3169  3514 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+12-24 20:30:43.428  3169  3514 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:43.428  3169  3514 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-24 20:30:43.428  3169  3514 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:43.428  3169  3514 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-24 20:30:43.432  3169  3395 I BugleRcsEngine: [101] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-24 20:30:44.075   495   535 I SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.webkit.WebViewUpdateService
+12-24 20:30:44.075   495   535 D SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.webkit.WebViewUpdateService took to complete: 0ms
+12-24 20:30:44.874  3625  3625 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-24 20:30:44.880  3625  3625 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-24 20:30:45.883  3625  3675 I GAv4    : Google Analytics 202.3.00 is starting up. To enable debug logging on a device run:
+12-24 20:30:45.883  3625  3675 I GAv4    :   adb shell setprop log.tag.GAv4 DEBUG
+12-24 20:30:46.301  2905  2964 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 20:30:46.301  2905  2964 E libc    : Access denied finding property "service.adb.tls.port"
+12-24 20:30:46.582  1137  2284 I anhw    : Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-24 20:30:50.635  3169  3216 I FA      : To enable debug logging run: adb shell setprop log.tag.FA VERBOSE
+12-24 20:30:50.635  3169  3216 I FA      : To enable faster debug mode event logging run:
+12-24 20:30:50.635  3169  3216 I FA      :   adb shell setprop debug.firebase.analytics.app com.google.android.apps.messaging
+12-24 20:30:52.063  3169  3239 W .apps.messagin: Verification of org.chromium.net.ExperimentalBidirectionalStream org.chromium.net.impl.CronetUrlRequestContext.a(java.lang.String, org.chromium.net.BidirectionalStream$Callback, java.util.concurrent.Executor, java.lang.String, java.util.List, int, boolean, java.util.Collection, boolean, int, boolean, int) took 245.735ms (207.54 bytecodes/s) (2072B approximate peak alloc)
+12-24 20:30:52.220   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{35d8af1 com.google.android.googlequicksearchbox/10123} BLOCKED
+12-24 20:30:52.220   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{68fc6d6 com.google.android.apps.messaging/10146} BLOCKED
+12-24 20:30:52.221   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{31d76d8 com.android.camera2/10135} BLOCKED
+12-24 20:30:52.221   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{d19a31 com.google.android.apps.docs/10139} BLOCKED
+12-24 20:30:52.221   495   552 I AppsFilter: interaction: PackageSetting{206a47b tv.dukkan.mythboundfighters/10167} -> PackageSetting{3cc5e2b com.google.android.calendar/10145} BLOCKED
+12-24 20:30:52.564  3169  3751 I BugleRcsEngine: [131] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-24 20:30:53.290  3169  3751 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:492)
+12-24 20:30:53.290  3169  3751 E BugleRcsEngine: 	at libcore.io.Linux.open(Native Method)
+12-24 20:30:53.290  3169  3751 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:53.290  3169  3751 E BugleRcsEngine: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:254)
+12-24 20:30:53.290  3169  3751 E BugleRcsEngine: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:166)
+12-24 20:30:53.290  3169  3751 E BugleRcsEngine: 	at libcore.io.IoBridge.open(IoBridge.java:478)
+12-24 20:30:53.351  3169  3395 I BugleRcsEngine: [101] xly.c: Checking if using CarrierServices.apk is possible. Enabled: true, isAtLeastM: true, runningInsideBugle: true
+12-24 20:30:55.017  2905  3096 E libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 20:30:55.017  2905  3096 E libc    : Access denied finding property "service.adb.tls.port"
