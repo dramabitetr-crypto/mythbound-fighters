@@ -177,6 +177,7 @@
   .tus.superT { background: linear-gradient(#c9a0ff, #7a4ae0); border-color: #e0d0ff; color: #fff; box-shadow: 0 5px 0 #4a2a99; }
   .tus.superT.hazirS { animation: nabiz .6s infinite; box-shadow: 0 5px 0 #4a2a99, 0 0 18px #c9a0ff; }
   .menuBaslik { width: 100%; max-width: 330px; font-weight: 900; font-size: 12px; opacity: .7; margin: 8px 0 0; letter-spacing: 1px; }
+  #perde { position: fixed; top: 0; right: 0; bottom: 0; left: 0; z-index: 25; background: radial-gradient(ellipse at 50% 40%, #35255a, #140c26 70%); display: none; align-items: center; justify-content: center; font-size: 22px; color: var(--altin); text-shadow: 0 2px 0 #000; } #perde.acik { display: flex; } #perde b { animation: nabiz 1s infinite; } /* arena kurulurken siyah ekran yerine */
   .menude #kontroller, .menude #hud, .menude #duelHud, .menude #durBtn, .menude #duyuru { visibility: hidden; } /* menüde oyun tuşları görünmesin */
   .sonucDugme { width: 100%; max-width: 330px; }
   /* Yan ekran: sayfalar geniş ve kısa ekrana göre, ana menüde kaydırmadan bütün düğmeler görünür */
@@ -232,6 +233,7 @@
 <div class="ekran" id="eSonuc"></div>
 <div class="ekran" id="eVs"></div>
 <div id="superOrtu"><i></i><b></b></div>
+<div id="perde"><b></b></div>
 <div class="ortu" id="ortu"><div class="pencere" id="pencere"></div></div>
 <div id="bildirim"></div>
 <div id="reklamDemo"><div id="reklamDemoYazi"></div><div style="font-size:14px;opacity:.6">DEMO</div></div>
@@ -273,7 +275,7 @@ const DIL = {
     best: "BEST VALUE", popular: "POPULAR", once: "ONE TIME", buy: "Buy", purchaseOk: "Purchase complete!", purchaseFail: "Purchase cancelled", adNotReady: "No ad available right now",
     demoNote: "Demo mode: no real payment", restore: "Restore purchases", rewardGot: "Reward received!", ofToday: "today",
     onlineText: "Online battles with real players (4 players per room, room codes to fight friends) are being prepared. Until then, bots fill the arena.", ok: "OK",
-    tip: "Tip: 3 punches in a row end with an uppercut! Knock rivals off the stage.", tipCtrl: "Down + Jump drops through platforms · Down + Kick in the air = dive kick",
+    prep: "Preparing the arena...", tip: "Tip: 3 punches in a row end with an uppercut! Knock rivals off the stage.", tipCtrl: "Down + Jump drops through platforms · Down + Kick in the air = dive kick",
     sp_kaan: "Ki Blast", sp_mira: "Lightning Kick", sp_bora: "Rising Uppercut", sp_sena: "Hurricane Kick", sp_pehlivan: "Wrestler's Throw", sp_kenji: "Triple Shuriken", sp_rio: "Flip Kick", sp_volkan: "Earthquake",
     it_bomb: "Bombs!", it_hammer: "Iron Fists!", it_bow: "Ki Crystal!", it_heart: "+30 Health", it_shield: "Shield!",
     ambush: "AMBUSH! Everyone targets you", lives: "lives", coins: "coins", realmCleared: "Realm cleared!", rotate: "Tip: turn your phone sideways for a bigger arena"
@@ -297,7 +299,7 @@ const DIL = {
     best: "EN AVANTAJLI", popular: "POPÜLER", once: "TEK SEFERLİK", buy: "Satın al", purchaseOk: "Satın alma tamam!", purchaseFail: "Satın alma iptal edildi", adNotReady: "Şu an reklam yok",
     demoNote: "Deneme modu: gerçek ödeme yok", restore: "Satın alımları geri yükle", rewardGot: "Ödül alındı!", ofToday: "bugün",
     onlineText: "Gerçek oyuncularla çevrimiçi savaş (odada 4 kişi, arkadaşlarınla oda koduyla dövüş) hazırlanıyor. O zamana kadar arenayı botlar dolduruyor.", ok: "Tamam",
-    tip: "İpucu: art arda 3 yumruk aparkatla biter! Rakipleri platformdan düşür.", tipCtrl: "Aşağı + Zıpla platformdan iner · Havada Aşağı + Tekme = dalış tekmesi",
+    prep: "Arena hazırlanıyor...", tip: "İpucu: art arda 3 yumruk aparkatla biter! Rakipleri platformdan düşür.", tipCtrl: "Aşağı + Zıpla platformdan iner · Havada Aşağı + Tekme = dalış tekmesi",
     sp_kaan: "Ki Topu", sp_mira: "Yıldırım Tekme", sp_bora: "Yükselen Aparkat", sp_sena: "Kasırga Tekme", sp_pehlivan: "Pehlivan Kündesi", sp_kenji: "Üçlü Shuriken", sp_rio: "Takla Tekme", sp_volkan: "Yer Sarsıntısı",
     it_bomb: "Bombalar!", it_hammer: "Demir Yumruk!", it_bow: "Ki Kristali!", it_heart: "+30 Can", it_shield: "Kalkan!",
     ambush: "PUSU! Herkes sana saldırıyor", lives: "can", coins: "altın", realmCleared: "Diyar tamamlandı!", rotate: "İpucu: daha büyük arena için telefonu yan çevir"
@@ -808,7 +810,10 @@ function botDovuscu(b, i, zor) {
 }
 
 /* ---------------- MAÇ ---------------- */
+let perdeSay = 0; // yeni arena ilk kez kurulurken birkaç kare geçiş perdesi gösterilir
+function perdeAc() { perdeSay = 7; $("perde").firstChild.textContent = T("prep"); $("perde").classList.add("acik"); }
 function macBaslat(ayar) {
+  if (!ayar.demo && R3.hazir && R3.aktifHarita !== String(ayar.harita)) perdeAc();
   const hn = ayar.harita; duel = null; tusModu("brawl");
   mac = { demo: !!ayar.demo, harita: hn, M: HARITALAR[hn], durum: "hazir", t: 0, dovuscular: [], mod: ayar.mod, bolum: ayar.bolum || null, pusu: !!ayar.pusu, sandikT: 6, sonucT: 0, devamHakki: ayar.mod === "macera", koBilgi: [] };
   arkaplan = arkaPlanUret(hn); parcaciklar = []; yazilar = []; mermiler = []; sandiklar = [];
@@ -1612,6 +1617,7 @@ function kaliteAyarla(dt) { // zayıf telefonda çözünürlüğü kendiliğinde
 }
 function dongu(z) {
   const dt = Math.max(0, Math.min(0.1, (z - onceki) / 1000)); onceki = z; zaman += dt;
+  if (perdeSay > 0) { perdeSay--; if (perdeSay >= 5) { requestAnimationFrame(dongu); return; } if (!perdeSay) $("perde").classList.remove("acik"); } // önce perde boyansın, sonra ağır kurulum yapılsın
   const durgun = mac && (mac.duraklatildi || $("ortu").classList.contains("acik") && !mac.demo);
   if (!durgun) { birikim += dt; let n = 0; while (birikim >= ADIM && n < 5) { guncelle(ADIM); birikim -= ADIM; n++; } if (n >= 5) birikim = 0; }
   ciz(dt); kaliteAyarla(dt);
