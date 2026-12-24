@@ -60,6 +60,15 @@ jobs:
         run: |
           cp android-ek/java/MainActivity.java android/app/src/main/java/tv/dukkan/mythboundfighters/MainActivity.java
           grep -q 'tamEkran' android/app/src/main/java/tv/dukkan/mythboundfighters/MainActivity.java
+          # Kamera çentiği yanındaki şerit ve açılış zemini beyaz değil, oyunun koyu rengi olsun
+          python3 - <<'PY'
+          p = "android/app/src/main/res/values/styles.xml"
+          s = open(p).read()
+          i = s.index('<style name="AppTheme.NoActionBar"'); j = s.index(">", i) + 1
+          s = s[:j] + '\n        <item name="android:windowBackground">@color/oyunZemin</item>' + s[j:]
+          open(p, "w").write(s)
+          PY
+          cat android/app/src/main/res/values/styles.xml
 
       - name: Android 16 (API 36) hedefi
         run: |
