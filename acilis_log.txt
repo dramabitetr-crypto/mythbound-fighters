@@ -1,0 +1,140 @@
+12-24 21:07:52.874   487  2283 I ActivityTaskManager: START u0 {flg=0x10000000 cmp=tv.dukkan.mythboundfighters/.MainActivity} from uid 2000
+12-24 21:07:52.893   997   997 I ContentCaptureHelper: Setting logging level to DEBUG
+12-24 21:07:52.894   487   521 I ActivityManager: Start proc 3135:tv.dukkan.mythboundfighters/u0a174 for next-top-activity {tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 21:07:53.265  3135  3135 W ziparchive: Unable to open '/data/app/~~M61V6aIcwcZqKppCTNatRQ==/tv.dukkan.mythboundfighters-DDaunl_ABGJn1wcCGc7d2A==/base.dm': No such file or directory
+12-24 21:07:53.265  3135  3135 W ziparchive: Unable to open '/data/app/~~M61V6aIcwcZqKppCTNatRQ==/tv.dukkan.mythboundfighters-DDaunl_ABGJn1wcCGc7d2A==/base.dm': No such file or directory
+12-24 21:07:53.353  3135  3135 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~M61V6aIcwcZqKppCTNatRQ==/tv.dukkan.mythboundfighters-DDaunl_ABGJn1wcCGc7d2A==/base.apk. target_sdk_version=36, uses_libraries=, library_path=/data/app/~~M61V6aIcwcZqKppCTNatRQ==/tv.dukkan.mythboundfighters-DDaunl_ABGJn1wcCGc7d2A==/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/tv.dukkan.mythboundfighters
+12-24 21:07:53.375  3135  3135 V GraphicsEnvironment: ANGLE Developer option for 'tv.dukkan.mythboundfighters' set to: 'default'
+12-24 21:07:53.376  3135  3135 V GraphicsEnvironment: ANGLE GameManagerService for tv.dukkan.mythboundfighters: false
+12-24 21:07:53.441  1683  1683 W SnapshotHandler: 	at libcore.io.IoBridge.open(IoBridge.java:574)
+12-24 21:07:53.441  1683  1683 W SnapshotHandler: 	at libcore.io.Linux.open(Native Method)
+12-24 21:07:53.441  1683  1683 W SnapshotHandler: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 21:07:53.441  1683  1683 W SnapshotHandler: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:274)
+12-24 21:07:53.441  1683  1683 W SnapshotHandler: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 21:07:53.441  1683  1683 W SnapshotHandler: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 21:07:53.476  3135  3135 I WebViewFactory: Loading com.google.android.webview version 109.0.5414.123 (code 541412337)
+12-24 21:07:53.481  3135  3135 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~DB8CCwCBDyELQPit1gQnug==/com.google.android.trichromelibrary_541412337-qqWOKEsrfmgLUkITqmv7Dw==/TrichromeLibrary.apk. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/lib/x86_64:/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~DB8CCwCBDyELQPit1gQnug==/com.google.android.trichromelibrary_541412337-qqWOKEsrfmgLUkITqmv7Dw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 21:07:53.482  3135  3135 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/WebViewGoogle.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/lib/x86_64:/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~DB8CCwCBDyELQPit1gQnug==/com.google.android.trichromelibrary_541412337-qqWOKEsrfmgLUkITqmv7Dw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand
+12-24 21:07:53.604  3135  3205 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tv.dukkan.mythboundfighters/app_webview/variations_seed_new"
+12-24 21:07:53.604  3135  3205 I cr_VariationsUtils: Failed reading seed file "/data/user/0/tv.dukkan.mythboundfighters/app_webview/variations_seed"
+12-24 21:07:53.680   487   521 I ActivityManager: Start proc 3209:com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0/u0ai9000 for  {tv.dukkan.mythboundfighters/org.chromium.content.app.SandboxedProcessService0:0}
+12-24 21:07:53.720  3135  3213 W chromium: [WARNING:dns_config_service_android.cc(115)] Failed to read DnsConfig.
+12-24 21:07:53.741   487   690 W LastMileLogger: Failed to stop event tracing: /sys/kernel/debug/tracing/instances/wifi/tracing_on: open failed: ENOENT (No such file or directory)
+12-24 21:07:53.741   487   690 W LastMileLogger: Failed to read event trace: /sys/kernel/debug/tracing/instances/wifi/trace
+12-24 21:07:53.811  1683  1683 I ContentCaptureHelper: Setting logging level to DEBUG
+12-24 21:07:53.822   487  1328 I AppsFilter: interaction: PackageSetting{158c268 tv.dukkan.mythboundfighters/10174} -> PackageSetting{276a681 com.google.android.as/10117} BLOCKED
+12-24 21:07:53.857  3135  3135 D Capacitor: Starting BridgeActivity
+12-24 21:07:53.879  3135  3135 D Capacitor: Registering plugin instance: CapacitorCookies
+12-24 21:07:53.880  3135  3135 D Capacitor: Registering plugin instance: WebView
+12-24 21:07:53.888   487   521 I ActivityManager: Start proc 3274:com.google.android.webview:webview_apk/u0a124 for service {com.google.android.webview/org.chromium.android_webview.nonembedded.AwComponentUpdateService}
+12-24 21:07:53.888  3135  3135 D Capacitor: Registering plugin instance: CapacitorHttp
+12-24 21:07:53.889  3135  3135 D Capacitor: Registering plugin instance: SystemBars
+12-24 21:07:53.891  3135  3135 D Capacitor: Registering plugin instance: App
+12-24 21:07:53.901  3135  3135 W Capacitor: Unable to read file at path public/plugins
+12-24 21:07:53.937  3135  3135 D Capacitor: Loading app at https://localhost
+12-24 21:07:54.004  3274  3274 I iew:webview_apk: Using CollectorTypeCC GC.
+12-24 21:07:54.004  3274  3274 W iew:webview_apk: Unexpected CPU variant for x86: x86_64.
+12-24 21:07:54.004  3274  3274 W iew:webview_apk: Known variants: atom, sandybridge, silvermont, kabylake, default
+12-24 21:07:54.054  3135  3135 D Capacitor: App started
+12-24 21:07:54.063  3135  3135 D Capacitor/AppPlugin: Firing change: true
+12-24 21:07:54.063  3135  3135 V Capacitor/AppPlugin: Notifying listeners for event appStateChange
+12-24 21:07:54.063  3135  3135 D Capacitor/AppPlugin: No listeners found for event appStateChange
+12-24 21:07:54.063  3135  3135 D Capacitor: App resumed
+12-24 21:07:54.124   487  1831 D CoreBackPreview: Window{c0ccadb u0 tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.IOnBackInvokedCallback$Stub$Proxy@bb90851, mPriority=0}
+12-24 21:07:54.131  3135  3214 D Capacitor: Handling local request: https://localhost/
+12-24 21:07:54.243   755   755 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 21:07:54.401  3274  3274 W iew:webview_apk: Entry not found
+12-24 21:07:54.402  3274  3274 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~DB8CCwCBDyELQPit1gQnug==/com.google.android.trichromelibrary_541412337-qqWOKEsrfmgLUkITqmv7Dw==/TrichromeLibrary.apk. target_sdk_version=33, uses_libraries=ALL, library_path=/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/lib/x86_64:/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~DB8CCwCBDyELQPit1gQnug==/com.google.android.trichromelibrary_541412337-qqWOKEsrfmgLUkITqmv7Dw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.webview
+12-24 21:07:54.411  3274  3274 D nativeloader: Configuring classloader-namespace for other apk /data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/WebViewGoogle.apk. target_sdk_version=33, uses_libraries=, library_path=/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/lib/x86_64:/data/app/~~NqBMDQpLGG8eUE8hkfCaEA==/com.google.android.webview-KurpoD2kJ7dpL0HlE5hNkg==/WebViewGoogle.apk!/lib/x86_64:/data/app/~~DB8CCwCBDyELQPit1gQnug==/com.google.android.trichromelibrary_541412337-qqWOKEsrfmgLUkITqmv7Dw==/TrichromeLibrary.apk!/lib/x86_64, permitted_path=/data:/mnt/expand:/data/user/0/com.google.android.webview
+12-24 21:07:54.459  1544  1544 D AugmentedAutofillService: handleOnConnected(): debug=true, verbose=false
+12-24 21:07:54.653  3209  3209 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:sandboxed_process0:org.chromium.content.app.SandboxedProcessService0:0
+12-24 21:07:54.766  1683  1683 I ContentCaptureHelper: Setting logging level to DEBUG
+12-24 21:07:54.797  3274  3274 V GraphicsEnvironment: ANGLE Developer option for 'com.google.android.webview' set to: 'default'
+12-24 21:07:54.797  3274  3274 V GraphicsEnvironment: ANGLE GameManagerService for com.google.android.webview: false
+12-24 21:07:54.867  3135  3226 D Capacitor: Handling local request: https://localhost/three.min.js
+12-24 21:07:54.887  3135  3217 D Capacitor: Handling local request: https://localhost/reklam.js
+12-24 21:07:54.888  3135  3217 D Capacitor: Handling local request: https://localhost/satin.js
+12-24 21:07:54.889  3135  3217 D Capacitor: Handling local request: https://localhost/heykel.js
+12-24 21:07:54.894  3135  3217 D Capacitor: Handling local request: https://localhost/ses.js
+12-24 21:07:54.895  3135  3217 D Capacitor: Handling local request: https://localhost/dovuscu.js
+12-24 21:07:54.896  3135  3217 D Capacitor: Handling local request: https://localhost/sahne.js
+12-24 21:07:54.934  3135  3135 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 21:07:54.934  3135  3135 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 21:07:54.934  3135  3135 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 21:07:54.935  3135  3135 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 21:07:54.935  3135  3135 E Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')
+12-24 21:07:54.974   487   509 W ziparchive: Unable to open '/data/app/~~M61V6aIcwcZqKppCTNatRQ==/tv.dukkan.mythboundfighters-DDaunl_ABGJn1wcCGc7d2A==/base.dm': No such file or directory
+12-24 21:07:54.976   487   509 I ActivityTaskManager: Displayed tv.dukkan.mythboundfighters/.MainActivity: +1s599ms
+12-24 21:07:54.982   487   513 I WindowManager: Screen frozen for +2s928ms due to Window{c0ccadb u0 tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 21:07:55.035  3274  3274 I cr_WebViewApkApp: Launched version=109.0.5414.123 minSdkVersion=29 isBundle=false processName=com.google.android.webview:webview_apk
+12-24 21:07:55.132  3135  3213 D Capacitor: Handling local request: https://localhost/arka/fon0.webp
+12-24 21:07:55.133  3135  3213 D Capacitor: Handling local request: https://localhost/arka/fon5.webp
+12-24 21:07:55.148  3135  3226 D Capacitor: Handling local request: https://localhost/arka/fon2.webp
+12-24 21:07:55.151  3135  3216 D Capacitor: Handling local request: https://localhost/arka/fon3.webp
+12-24 21:07:55.151  3135  3217 D Capacitor: Handling local request: https://localhost/arka/fon4.webp
+12-24 21:07:55.151  3135  3214 D Capacitor: Handling local request: https://localhost/arka/fon1.webp
+12-24 21:07:55.255   487  1503 I WindowManager: finishDrawing of orientation change: Window{c0ccadb u0 tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity} 278ms
+12-24 21:07:55.520   755   755 D NavigationModeController:     /product/overlay/GoogleWebViewOverlay.apk
+12-24 21:07:55.565   997  1092 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 21:07:55.724  3274  3422 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-24 21:07:55.814  3274  3422 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-24 21:07:55.815  3274  3422 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-24 21:07:55.846  3135  3135 I Capacitor/Console: File:  - Line 339 - Msg: [object Object]
+12-24 21:07:55.847  3135  3135 V Capacitor/Plugin: To native (Capacitor plugin): callbackId: 57546097, pluginId: App, methodName: addListener
+12-24 21:07:55.847  3135  3135 V Capacitor: callback: 57546097, pluginId: App, methodName: addListener, methodData: {"eventName":"backButton"}
+12-24 21:07:55.850  3274  3419 W cr_AWNetworkFetcherTask: 	at org.chromium.android_webview.nonembedded.NetworkFetcherTask.download(chromium-TrichromeWebViewGoogle6432.apk-stable-541412337:48)
+12-24 21:07:56.179   487  1832 I WindowManager: finishDrawing of orientation change: Window{c0ccadb u0 tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity} 197ms
+12-24 21:07:56.210   487   513 I WindowManager: Screen frozen for +769ms due to Window{c0ccadb u0 tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 21:07:56.657  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=tv.dukkan.mythboundfighters fieldId=2131230914 fieldName=null extras=null}, false)
+12-24 21:07:56.804  1451  1451 I GoogleInputMethodService: GoogleInputMethodService.onStartInput():1877 onStartInput(EditorInfo{inputType=0x0(NULL) imeOptions=0x12000000 privateImeOptions=null actionName=UNSPECIFIED actionLabel=null actionId=0 initialSelStart=-1 initialSelEnd=-1 initialCapsMode=0x0 hintText=null label=null packageName=tv.dukkan.mythboundfighters fieldId=2131230914 fieldName=null extras=null}, false)
+12-24 21:07:58.782  1252  2967 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-24 21:07:58.782  1252  2967 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-24 21:07:58.782  1252  2967 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-24 21:07:59.736  1252  2885 W libc    : Access denied finding property "ro.hardware.chipname"
+12-24 21:07:59.966  1685  1895 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-24 21:07:59.966  1685  1895 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-24 21:07:59.966  1685  1895 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-24 21:07:59.966  1685  1895 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-24 21:07:59.966  1685  1895 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-24 21:07:59.966  1685  1895 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-24 21:08:00.152   487   543 I AppsFilter: interaction: PackageSetting{158c268 tv.dukkan.mythboundfighters/10174} -> PackageSetting{c3580c7 com.google.android.apps.messaging/10112} BLOCKED
+12-24 21:08:00.152   487   543 I AppsFilter: interaction: PackageSetting{158c268 tv.dukkan.mythboundfighters/10174} -> PackageSetting{eea6f4 com.google.android.gm/10143} BLOCKED
+12-24 21:08:00.152   487   543 I AppsFilter: interaction: PackageSetting{158c268 tv.dukkan.mythboundfighters/10174} -> PackageSetting{1339e1d com.google.android.partnersetup/10104} BLOCKED
+12-24 21:08:00.152   487   543 I AppsFilter: interaction: PackageSetting{158c268 tv.dukkan.mythboundfighters/10174} -> PackageSetting{4955892 com.google.android.apps.youtube.music/10130} BLOCKED
+12-24 21:08:00.152   487   543 I AppsFilter: interaction: PackageSetting{158c268 tv.dukkan.mythboundfighters/10174} -> PackageSetting{77f6263 com.google.android.cellbroadcastreceiver/10162} BLOCKED
+12-24 21:08:00.990  3135  3665 D ProfileInstaller: Installing profile for tv.dukkan.mythboundfighters
+12-24 21:08:01.529  1252  2967 I ModuleSetMgr: Download of container feature multipackage_debug is disabled.
+12-24 21:08:01.530  1252  2967 I ModuleSetMgr: Download of container feature permissions_debug is disabled.
+12-24 21:08:01.531  1252  2967 I ModuleSetMgr: Download of container feature semanticlocation_debug is disabled.
+12-24 21:08:01.546  1252  2963 I BlockstoreStorage: Clearing Blockstore Data for package tv.dukkan.mythboundfighters [CONTEXT service_id=258 ]
+12-24 21:08:01.566  1018  3686 I FontLog : Package tv.dukkan.mythboundfighters has no metadata [CONTEXT service_id=132 ]
+12-24 21:08:03.075  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-24 21:08:03.075  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-24 21:08:03.075  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.access(BlockGuardOs.java:74)
+12-24 21:08:03.075  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.access(ForwardingOs.java:128)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:269)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.open(BlockGuardOs.java:272)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.open(ForwardingOs.java:563)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:560)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.fstat(BlockGuardOs.java:194)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.fstat(ForwardingOs.java:261)
+12-24 21:08:03.076  1845  1845 D StrictMode: 	at libcore.io.IoBridge.open(IoBridge.java:563)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.write(BlockGuardOs.java:447)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.write(ForwardingOs.java:943)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.IoBridge.write(IoBridge.java:646)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.chmod(BlockGuardOs.java:81)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.chmod(ForwardingOs.java:165)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.stat(BlockGuardOs.java:419)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.stat(ForwardingOs.java:846)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.BlockGuardOs.remove(BlockGuardOs.java:365)
+12-24 21:08:03.077  1845  1845 D StrictMode: 	at libcore.io.ForwardingOs.remove(ForwardingOs.java:673)
+12-24 21:08:03.681   487   520 D SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.webkit.WebViewUpdateService
+12-24 21:08:03.681   487   520 V SystemServerTimingAsync: ssm.onUnlockedUser-0_com.android.server.webkit.WebViewUpdateService took to complete: 0ms
+12-24 21:08:03.852   997  1092 I Launcher.IconCache: Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{tv.dukkan.mythboundfighters/tv.dukkan.mythboundfighters.MainActivity}
+12-24 21:08:04.109  3135  3225 D Capacitor: Handling local request: https://localhost/favicon.ico
+12-24 21:08:04.226  2928  2996 W libc    : Access denied finding property "persist.adb.tls_server.enable"
+12-24 21:08:04.226  2928  2996 W libc    : Access denied finding property "service.adb.tls.port"
+12-24 21:08:04.262  3965  3965 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
+12-24 21:08:04.263  3965  3965 D NetworkSecurityConfig: Using Network Security Config from resource network_security_config debugBuild: false
