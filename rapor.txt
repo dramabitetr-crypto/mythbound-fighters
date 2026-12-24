@@ -1,0 +1,34 @@
+cihaz sdk_gphone64_x86_64 14 Physical size: 1080x2340
+webview Current WebView package (name, version): (com.google.android.webview, 113.0.5672.136)
+Google Play Hizmetleri yenilensin diye bekleniyor
+Starting: Intent { cmp=tv.dukkan.mythboundfighters/.MainActivity } Status: ok LaunchState: COLD Activity: tv.dukkan.mythboundfighters/.MainActivity TotalTime: 5661 WaitTime: 5694 Complete 
+süreç 6109
+çıkış bilgisi ACTIVITY MANAGER PROCESS EXIT INFO (dumpsys activity exit-info)
+Last Timestamp of Persistence Into Persistent Storage: 1970-01-01 00:00:00.000
+
+bağlanamadı sayfa 45 sn yanıt vermedi
+bağlanamadı sayfa 45 sn yanıt vermedi
+web görünümleri ["https://localhost/"]
+KONSOL Failed to load resource: the server responded with a status of 404 (Not Found)
+web alanı [66,1080.75,948.75,"0px"] [802,345,2.75,"en","menude","Chrome/113.0.5672.136","0px",""]
+web görünümü bulunamadı
+yeniden başlatma ["configuration_changed: 536894968","configuration_changed: 8","configuration_changed: 512","configuration_changed: 268435456","configuration_changed: 536871936","configuration_changed: 1024","configuration_changed: -2147483648","wm_relaunch_resume_activity: [0,215360289,5,com.android.settings/.FallbackHome,80000000]","wm_on_destroy_called: [215360289,com.android.settings.FallbackHome,performDestroy,12]","configuration_changed: 3","wm_on_destroy_called: [99619605,com.google.android.googlesdksetup.DefaultActivity,performDestroy,0]","wm_on_destroy_called: [215360289,com.android.settings.FallbackHome,performDestroy,59]"]
+sınıf  [null,true,0]
+YOK [data-n="1"]
+YOK [data-n="1"]
+YOK [data-n="1"]
+dokunarak başladı 
+mod ["macera","savas",2]
+tuş yerleri {"joy":[217.25,869.2500076293945,178.75],"zipla":[2082.250015258789,962.7500076293945,85.25],"yumruk":[1873.250015258789,962.7500076293945,85.25],"tekme":[2082.250015258789,753.7500076293945,85.25]}
+örnek 50 zemin çizgisi 0.749 0.756 ayak en alt 1.263 baş en üst -0.091 sayfa kayması 0
+durumlar ["savas"]
+web görünümü ["136","0","2340","1080"]
+yan ölçü [802,393,393.0909118652344,0] [0.754,0.158,-0.021,0,0,0,"bitti"]
+web görünümü ["136","0","2340","1080"]
+kare hızı 7
+geri ["savas",["eMenu"]]
+duel ["duel",0]
+çökme 0 0
+konsol ["Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')","Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')","Capacitor/Console: File:  - Line 6 - Msg: Error injecting safe area CSS: TypeError: Cannot read properties of null (reading 'style')"]
+bellek TOTAL   106408    67276    10392      158   239424    46258    37274     4806
+süre 265769
