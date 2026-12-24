@@ -177,6 +177,25 @@
   .tus.superT { background: linear-gradient(#c9a0ff, #7a4ae0); border-color: #e0d0ff; color: #fff; box-shadow: 0 5px 0 #4a2a99; }
   .tus.superT.hazirS { animation: nabiz .6s infinite; box-shadow: 0 5px 0 #4a2a99, 0 0 18px #c9a0ff; }
   .menuBaslik { width: 100%; max-width: 330px; font-weight: 900; font-size: 12px; opacity: .7; margin: 8px 0 0; letter-spacing: 1px; }
+  .menude #kontroller, .menude #hud, .menude #duelHud, .menude #durBtn, .menude #duyuru { visibility: hidden; } /* menüde oyun tuşları görünmesin */
+  .sonucDugme { width: 100%; max-width: 330px; }
+  /* Yan ekran: sayfalar geniş ve kısa ekrana göre, ana menüde kaydırmadan bütün düğmeler görünür */
+  @media (orientation: landscape) {
+    .ekran .ustBar { max-width: 760px; } .ekran > h2 { margin: -36px 0 8px; height: 32px; line-height: 32px; font-size: 22px; white-space: nowrap; pointer-events: none; }
+    .izgara { grid-template-columns: repeat(8, 1fr); max-width: 760px; } .bolumler, .detay, .teklifler, .diyarBaslik, .etiket, .ekran > .secici { max-width: 760px; } .bolum { aspect-ratio: auto; height: 56px; min-height: 0; } .teklifler { grid-template-columns: repeat(3, 1fr); }
+    #sBasla, #dBasla { position: -webkit-sticky; position: sticky; bottom: 0; z-index: 2; flex: none; margin: 8px 0 4px; padding: 11px; } /* Dövüş düğmesi hep görünür */
+    .sonucBaslik { margin-top: 2vh; font-size: 38px; } .yildizlar { font-size: 38px; margin: 0; } .odul { margin: 4px 0 8px; }
+    .sonucDugme { max-width: 720px; display: grid; grid-template-columns: repeat(auto-fit, minmax(150px, 1fr)); grid-column-gap: 10px; column-gap: 10px; } .sonucDugme .menuBtn { font-size: 17px; padding: 13px 6px; max-width: none; }
+    .pencere { max-width: 420px; padding: 12px 16px 12px; max-height: 94vh; } .pencere h2 { margin: 2px 0 6px; } .pencere p { margin: 6px 0; } .ayar { padding: 5px 2px; } .ortu { padding: 8px; }
+    #eMenu.acik { display: grid; grid-template-columns: minmax(0, 320px) minmax(0, 320px); grid-column-gap: 26px; column-gap: 26px; justify-content: center; align-content: center; padding-top: calc(var(--ust) + 6px); padding-bottom: calc(var(--alt) + 10px); }
+    #eMenu .ustBar { grid-column: 1 / -1; grid-row: 1; max-width: none; }
+    #eMenu .logo { grid-column: 1 / -1; grid-row: 1; margin: 0 !important; align-self: center; white-space: nowrap; pointer-events: none; }
+    #eMenu .logo .b1, #eMenu .logo .b2 { display: inline-block; vertical-align: middle; } #eMenu .logo .b1 { font-size: 15px; letter-spacing: 3px; margin-right: 8px; } #eMenu .logo .b2 { font-size: 34px; -webkit-text-stroke: 1.2px #6a2a10; }
+    #eMenu .menuBaslik { max-width: none; margin: 10px 0 0; } #eMenu .menuBtn, #eMenu .yanyana { max-width: none; } #eMenu .menuBtn { margin: 5px 0; padding: 11px 8px; }
+    #eMenu > :nth-child(3) { grid-column: 1; grid-row: 2; } #eMenu > :nth-child(4) { grid-column: 1; grid-row: 3; } #eMenu > :nth-child(5) { grid-column: 1; grid-row: 4; } #eMenu > :nth-child(9) { grid-column: 1; grid-row: 5; }
+    #eMenu > :nth-child(6) { grid-column: 2; grid-row: 2; } #eMenu > :nth-child(7) { grid-column: 2; grid-row: 3; } #eMenu > :nth-child(8) { grid-column: 2; grid-row: 4; } #eMenu > :nth-child(10) { grid-column: 2; grid-row: 5; align-self: center; margin: 0; }
+    #eMenu > :nth-child(7) .menuBtn { font-size: 18px; } #mOnline { font-size: 16px; } #mOnline small { display: none; }
+  }
   /* Eski telefon (WebView 84'ten eski): esnek kutu aralığı yok, yerine kenar boşluğu */
   .bosluksuz #hud > * + *, .bosluksuz .kart > * + *, .bosluksuz .para > * + *, .bosluksuz .stat > * + *, .bosluksuz .dTaraf > * + *, .bosluksuz .dSatir > * + *, .bosluksuz .teklif .buyuk > * + *, .bosluksuz .odul > * + * { margin-left: 5px; }
   .bosluksuz .ustBar > * + *, .bosluksuz .yanyana > * + *, .bosluksuz .detay > * + *, .bosluksuz .vsKap > * + * { margin-left: 9px; } .bosluksuz .secici > * { margin: 3px; }
@@ -1385,11 +1404,11 @@ function sonucGoster() {
     <div class="odul">${ikonHtml("altin", 26)} +${fmt(altin)} ${elmas ? `&nbsp; ${ikonHtml("elmas", 26)} +${elmas}` : ""}</div>
     <div style="opacity:.8;margin-bottom:10px">K.O.: ${p.koSayi}</div>
     ${metin ? `<div style="color:#5fd35f;font-weight:900;margin-bottom:10px">${metin}</div>` : ""}
-    ${k && reklamMumkun() ? `<button class="menuBtn yesil" id="sIki">${ikonHtml("reklam", 18)} ${T("doubleCoins")}</button>` : ""}
+    <div class="sonucDugme">${k && reklamMumkun() ? `<button class="menuBtn yesil" id="sIki">${ikonHtml("reklam", 18)} ${T("doubleCoins")}</button>` : ""}
     ${!k && mac.mod === "macera" && mac.devamHakki && reklamMumkun() ? `<button class="menuBtn yesil" id="sDevam">${ikonHtml("reklam", 18)} ${T("continueAd")}</button>` : ""}
     ${k && mac.mod === "macera" && mac.bolum < BOLUM_SAYI ? `<button class="menuBtn" id="sSonraki">${T("next")}</button>` : ""}
     <button class="menuBtn ${k ? "mavi" : ""}" id="sTekrar">${T("retry")}</button>
-    <button class="menuBtn gri" id="sMenu">${T("menu")}</button>`;
+    <button class="menuBtn gri" id="sMenu">${T("menu")}</button></div>`;
   ekranAc("eSonuc");
   const ik = $("sIki"); if (ik) ik.onclick = () => odulluReklam(() => { S.altin += altin; kaydet(); ik.remove(); bildir("+" + fmt(altin)); });
   const dv = $("sDevam"); if (dv) dv.onclick = () => odulluReklam(() => { mac.devamHakki = false; p.canlar = 1; p.olu = true; p.dogma = 0.3; mac.durum = "savas"; mac.sonucGosterildi = false; ekranKapat(); hudGuncelle(); });
@@ -1399,8 +1418,8 @@ function sonucGoster() {
 }
 function gecisReklam(devam) { if (!S.iap.vip && macSayac % 3 === 0 && window.reklamGecis) window.reklamGecis(devam); else devam(); }
 
-function ekranAc(id) { document.querySelectorAll(".ekran").forEach((e) => e.classList.toggle("acik", e.id === id)); }
-function ekranKapat() { document.querySelectorAll(".ekran").forEach((e) => e.classList.remove("acik")); }
+function ekranAc(id) { document.body.classList.add("menude"); document.querySelectorAll(".ekran").forEach((e) => e.classList.toggle("acik", e.id === id)); }
+function ekranKapat() { document.body.classList.remove("menude"); document.querySelectorAll(".ekran").forEach((e) => e.classList.remove("acik")); }
 function ustBar(geri) {
   return `<div class="ustBar">${geri ? `<button class="ikonBtn geri" data-geri>‹</button>` : ""}<div class="para">${ikonHtml("altin", 18)} ${fmt(S.altin)}</div><div class="para">${ikonHtml("elmas", 18)} ${fmt(S.elmas)}</div><div style="flex:1"></div>
     ${geri ? "" : `<button class="ikonBtn" id="mGunluk">${ikonHtml("sandik", 22)}</button><button class="ikonBtn" id="mAyar">${ikonHtml("disli", 22)}</button>`}</div>`;
@@ -1571,7 +1590,7 @@ function ayarPencere(oyunda) {
     <div class="ayar">${T("sound")}<button class="btn ${S.ayar.ses ? "" : "gri"}" id="aSes">${S.ayar.ses ? T("on") : T("off")}</button></div>
     <div class="ayar">${T("music")}<button class="btn ${S.ayar.muzik ? "" : "gri"}" id="aMuzik">${S.ayar.muzik ? T("on") : T("off")}</button></div>
     ${oyunda ? "" : `<div class="ayar">${T("language")}<select id="aDil"><option value="auto">${T("auto")}</option><option value="en">English</option><option value="tr">Türkçe</option></select></div>`}
-    <p style="font-size:12px;opacity:.6">Mythbound Brawl · v1.0 · © Dükkan TV</p>
+    <p style="font-size:12px;opacity:.6">Mythbound Fighters · © Dükkan TV</p>
     ${oyunda ? `<button class="btn gri" id="aCik">${T("quit")}</button><button class="btn" id="aDevam">${T("resume")}</button>` : `<button class="btn gri" data-kapat>${T("close")}</button>`}`);
   $("aSes").onclick = () => { S.ayar.ses = !S.ayar.ses; kaydet(); ayarPencere(oyunda); };
   $("aMuzik").onclick = () => { S.ayar.muzik = !S.ayar.muzik; kaydet(); ayarPencere(oyunda); };
@@ -2054,11 +2073,11 @@ function duelMacBitti(kazandi) {
     ${ay.mod === "arcade" ? `<div style="margin:6px 0 10px;font-weight:900;opacity:.85">${T("arcade")} ${Math.min(ay.arcadeSira + 1, ARCADE_SIRA_UZ)} / ${ARCADE_SIRA_UZ}</div>` : `<div style="height:14px"></div>`}
     <div class="odul">${ikonHtml("altin", 26)} +${fmt(altin)} ${elmas ? `&nbsp; ${ikonHtml("elmas", 26)} +${elmas}` : ""}</div>
     ${metin ? `<div style="color:#5fd35f;font-weight:900;margin-bottom:10px">${metin}</div>` : ""}
-    ${kazandi && altin && reklamMumkun() ? `<button class="menuBtn yesil" id="dIki">${ikonHtml("reklam", 18)} ${T("doubleCoins")}</button>` : ""}
+    <div class="sonucDugme">${kazandi && altin && reklamMumkun() ? `<button class="menuBtn yesil" id="dIki">${ikonHtml("reklam", 18)} ${T("doubleCoins")}</button>` : ""}
     ${!kazandi && ay.mod === "arcade" && reklamMumkun() ? `<button class="menuBtn yesil" id="dDevam">${ikonHtml("reklam", 18)} ${T("continueFight")}</button>` : ""}
     ${sonra ? `<button class="menuBtn" id="dSonraki">${T("nextFight")}</button>` : ""}
     <button class="menuBtn ${sonra ? "mavi" : ""}" id="dTekrar">${T("retry")}</button>
-    <button class="menuBtn gri" id="dMenu">${T("menu")}</button>`;
+    <button class="menuBtn gri" id="dMenu">${T("menu")}</button></div>`;
   ekranAc("eSonuc");
   const ik = $("dIki"); if (ik) ik.onclick = () => odulluReklam(() => { S.altin += altin; kaydet(); ik.remove(); bildir("+" + fmt(altin)); });
   const dv = $("dDevam"); if (dv) dv.onclick = () => odulluReklam(() => vsEkrani(Object.assign({}, ay)));

@@ -56,6 +56,11 @@ jobs:
           sed -i '/<application/i\    <uses-feature android:name="android.hardware.screen.landscape" android:required="false" />' $M
           grep -q 'screen.landscape" android:required="false"' $M
 
+      - name: Tam ekran (sistem çubukları gizli)
+        run: |
+          cp android-ek/java/MainActivity.java android/app/src/main/java/tv/dukkan/mythboundfighters/MainActivity.java
+          grep -q 'tamEkran' android/app/src/main/java/tv/dukkan/mythboundfighters/MainActivity.java
+
       - name: Android 16 (API 36) hedefi
         run: |
           V=android/variables.gradle
