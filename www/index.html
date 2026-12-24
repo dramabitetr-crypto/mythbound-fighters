@@ -198,7 +198,7 @@
   }
   /* Eski telefon (WebView 84'ten eski): esnek kutu aralığı yok, yerine kenar boşluğu */
   .bosluksuz #hud > * + *, .bosluksuz .kart > * + *, .bosluksuz .para > * + *, .bosluksuz .stat > * + *, .bosluksuz .dTaraf > * + *, .bosluksuz .dSatir > * + *, .bosluksuz .teklif .buyuk > * + *, .bosluksuz .odul > * + * { margin-left: 5px; }
-  .bosluksuz .ustBar > * + *, .bosluksuz .yanyana > * + *, .bosluksuz .detay > * + *, .bosluksuz .vsKap > * + * { margin-left: 9px; } .bosluksuz .secici > * { margin: 3px; }
+  .bosluksuz .ustBar > * + *, .bosluksuz .yanyana > * + *, .bosluksuz .detay > * + *, .bosluksuz .vsKap > * + * { margin-left: 9px; } .bosluksuz .secici > * { margin: 3px; } .bosluksuz #eMenu .yanyana > * + * { margin-left: 9px; }
 </style>
 <script>/* Çok eski telefonlarda kutular arası boşluk çalışmaz; varsa "bosluksuz" sınıfı devreye girer */
 (function(){var d=document.createElement("div");d.style.cssText="display:flex;flex-direction:column;row-gap:1px;position:absolute";d.appendChild(document.createElement("i"));d.appendChild(document.createElement("i"));document.documentElement.appendChild(d);if(d.scrollHeight!==1)document.documentElement.classList.add("bosluksuz");d.remove();})();</script>
