@@ -10,7 +10,8 @@
   :root { --ust: env(safe-area-inset-top, 0px); --alt: env(safe-area-inset-bottom, 0px); --sol: env(safe-area-inset-left, 0px); --sag: env(safe-area-inset-right, 0px);
     --koyu: #140c26; --panel: #2a1d45; --panel2: #352558; --cizgi: #5b4590; --altin: #ffcf4a; --yesil: #5fd35f; --kirmizi: #ff5a6a; --metin: #fff3e0; }
   * { box-sizing: border-box; -webkit-tap-highlight-color: transparent; user-select: none; -webkit-user-select: none; -webkit-touch-callout: none; }
-  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--koyu); color: var(--metin); font-family: "Trebuchet MS", "Segoe UI", Roboto, system-ui, sans-serif; touch-action: none; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: var(--koyu); color: var(--metin); font-family: "Trebuchet MS", "Segoe UI", Roboto, system-ui, sans-serif; touch-action: none; overscroll-behavior: none; }
+  body { position: fixed; inset: 0; width: 100%; } /* sayfa hiçbir durumda kaymaz */
   button { font-family: inherit; border: 0; cursor: pointer; color: inherit; background: none; padding: 0; }
   #app { position: fixed; inset: 0; display: flex; flex-direction: column; }
   #oyunKap { position: relative; flex: none; width: 100%; height: min(80vw, 54vh); margin-top: var(--ust); background: #000; overflow: hidden; }
@@ -58,7 +59,7 @@
   #duyuru.goster { opacity: 1; transform: scale(1); }
 
   /* Ekranlar */
-  .ekran { position: fixed; inset: 0; z-index: 10; display: none; flex-direction: column; align-items: center; padding: calc(var(--ust) + 10px) 14px calc(var(--alt) + 14px); overflow-y: auto; background: linear-gradient(rgba(20,12,38,.55), rgba(20,12,38,.92) 45%); }
+  .ekran { position: fixed; inset: 0; z-index: 10; display: none; flex-direction: column; align-items: center; padding: calc(var(--ust) + 10px) 14px calc(var(--alt) + 14px); overflow-y: auto; overscroll-behavior: contain; background: linear-gradient(rgba(20,12,38,.55), rgba(20,12,38,.92) 45%); }
   .ekran.acik { display: flex; animation: belir .2s; }
   @keyframes belir { from { opacity: 0; } }
   .ustBar { width: 100%; max-width: 520px; display: flex; gap: 8px; align-items: center; }
@@ -597,7 +598,7 @@ function ciz3D(dt) {
       if (y < -3) y = 12; if (x < -17) x = 17; if (x > 17) x = -17; a.setXY(i, x, y); }
     a.needsUpdate = true; }
   // kamera
-  kameraGuncelle();
+  kameraGuncelle(dt);
   const cam = R3.kamera, asp = oyunC.clientWidth / Math.max(1, oyunC.clientHeight);
   cam.aspect = asp; cam.updateProjectionMatrix();
   const cx = X3(kam.x + kam.w / 2), cy = Y3(kam.y + kam.h / 2);
@@ -790,7 +791,7 @@ function macBaslat(ayar) {
   const lst = [];
   if (ayar.oyuncu) { const p = oyuncuDovuscu(ayar.oyuncu); p.canlar = ayar.canlar || 3; lst.push(p); }
   ayar.botlar.forEach((b, i) => { const f = botDovuscu(b, lst.length, ayar.zor); f.canlar = b.can_ || ayar.botCan || 3; lst.push(f); });
-  lst.forEach((f, i) => { f.x = mac.M.dog[i % 4]; f.y = -10 - i * 6; f.yon = f.x < W / 2 ? 1 : -1; f.koru = 0.5; });
+  lst.forEach((f, i) => { f.x = mac.M.dog[i % 4]; f.y = -10 - i * 6; f.yon = f.x < W / 2 ? 1 : -1; f.koru = 0.5; f.dogus = true; }); kam.ilk = false;
   mac.dovuscular = lst; mac.oyuncu = lst.find((f) => f.oyuncu) || null;
   hudKur(); oyunTusDurumu();
   if (!ayar.demo) { duyuru(T("ready"), 1100); setTimeout(() => { if (mac && mac.durum === "hazir") { mac.durum = "savas"; duyuru(T("fight"), 700); SES.darbe(true); SES.gur(0.35, 0.4, "bandpass", 500, 3000, 1); } }, 1200);
@@ -859,7 +860,7 @@ function guncelleDovuscu(f, dt) {
   if (f.vy >= 0) for (const p of PLAT) {
     if (f.x + f.hw > p.x && f.x - f.hw < p.x + p.w && oncekiY <= p.y + 0.5 && f.y >= p.y) {
       if (!p.kalin && f.inme > 0) continue;
-      f.y = p.y; f.vy = 0; f.yerde = true; f.ziplama = 0; f.uzerinde = p;
+      f.y = p.y; f.vy = 0; f.yerde = true; f.ziplama = 0; f.uzerinde = p; f.dogus = false;
       if (!eskiYerde) { toz(f, 3); if (f.dalis) { f.dalis = false; f.durum = "dur"; sarsinti = Math.max(sarsinti, 0.1); } }
       break;
     }
@@ -935,7 +936,7 @@ function ol(f) {
   hudGuncelle(); kazananKontrol();
 }
 function yenidenDog(f) {
-  const xs = mac.M.dog; f.x = xs[Math.floor(Math.random() * xs.length)]; f.y = -8; f.vx = 0; f.vy = 0; f.can = f.maxCan; f.olu = false; f.koru = 2; f.sersem = 0; f.yerde = false;
+  const xs = mac.M.dog; f.x = xs[Math.floor(Math.random() * xs.length)]; f.y = Math.max(-8, Math.min(44, kam.y + 20)); f.vx = 0; f.vy = 0; f.dogus = true; f.can = f.maxCan; f.olu = false; f.koru = 2; f.sersem = 0; f.yerde = false;
 }
 function kazananKontrol() {
   if (mac.durum !== "savas") return;
@@ -1140,8 +1141,8 @@ function hava(dt) {
 
 /* ---------------- ÇİZİM ---------------- */
 let zaman = 0;
-const kam = { x: 0, y: 0, w: W, h: H };
-function kameraGuncelle() {
+const kam = { x: 0, y: 0, w: W, h: H, hvh: H, yuk: 0, bekle: 0 };
+function kameraGuncelle(dt = 1 / 60) {
   const oran = oyunC.clientWidth / Math.max(1, oyunC.clientHeight);
   if (mac && mac.mod === "duel") { // bire bir: iki dövüşçüye odaklı yakın kamera, zemin ekranın altında
     const [a, b] = mac.dovuscular, x1 = Math.min(a.x, b.x), x2 = Math.max(a.x, b.x), dik = oran < 1.6;
@@ -1152,19 +1153,33 @@ function kameraGuncelle() {
     const hx = orta - vw / 2, k = kam.duelIlk ? hiz : 1; kam.duelIlk = true;
     kam.w += (vw - kam.w) * k; kam.h = kam.w / oran; kam.x += (hx - kam.x) * k; kam.y += (hy - kam.y) * k; return;
   }
-  kam.duelIlk = false;
-  let x1 = 0, x2 = W, y1 = 0, y2 = H;
-  const canli = mac && !mac.demo ? mac.dovuscular.filter((f) => !f.olu && f.ko <= 0 && f.y > -20) : [];
-  if (canli.length) { x1 = Math.min(...canli.map((f) => f.x)); x2 = Math.max(...canli.map((f) => f.x)); y1 = Math.min(...canli.map((f) => f.y - f.boy)); y2 = Math.max(...canli.map((f) => f.y)); }
-  let vw = Math.max(112, x2 - x1 + 76, (y2 - y1 + 56) * oran); vw = Math.min(vw, W, H * oran);
-  if (!canli.length) vw = Math.min(W, H * oran);
-  const vh = vw / oran;
-  const altPay = R3.hazir && innerWidth > innerHeight ? 46 : 0; // yatay ekranda tuşlar için alt boşluk
-  let cx = (x1 + x2) / 2, cy = (y1 + y2) / 2 + 6 + altPay * 0.5;
-  let hx = Math.max(0, Math.min(W - vw, cx - vw / 2)), hy = Math.max(0, Math.min(H + altPay - vh, cy - vh / 2));
-  const k = kam.ilk ? 0.08 : 1; kam.ilk = true;
-  kam.w += (vw - kam.w) * k; kam.h = kam.w / oran; kam.x += (hx - kam.x) * k; kam.y += (hy - kam.y) * k;
-  kam.x = Math.max(0, Math.min(W - kam.w, kam.x)); kam.y = Math.max(0, Math.min(H + altPay - kam.h, kam.y));
+  kam.duelIlk = false; arenaKamera(oran, dt);
+}
+/* Arena kamerası: zemin çizgisi ekranda hep aynı yükseklikte durur. Rakiplerin zıplaması, uçması ya da
+   gökten yeniden doğması ekranı kaydırmaz; yalnız yakınlık değişir. Yukarı bakış, oyuncu kendisi çok yükselirse olur. */
+function arenaKamera(oran, dt) {
+  const yatay = innerWidth > innerHeight, taban = yatay ? 0.75 : 0.84; // zeminin ekrandaki yeri
+  const zemin = mac ? Math.max(...mac.M.kalin.map((z) => z[2])) : 124, tamVh = Math.max((zemin - 30) / taban, Math.min(150, W * 0.94 / oran));
+  const canli = mac && !mac.demo ? mac.dovuscular.filter((f) => !f.olu && f.ko <= 0 && !f.dogus && f.y < H + 6) : [];
+  const p = canli.find((f) => f.oyuncu) || null;
+  let vh = tamVh, orta = W / 2;
+  if (canli.length) {
+    const xs = canli.map((f) => f.x), x1 = Math.min(...xs), x2 = Math.max(...xs), ust = Math.min(...canli.map((f) => (f === p || f.yerde ? f.y - f.boy : Math.max(f.y, 58) - f.boy))) - 12;
+    vh = Math.min(tamVh, Math.max(yatay ? 82 : 100, (x2 - x1 + 74) / oran, (zemin - ust) / (taban - 0.04)));
+    orta = p ? (x1 + x2) * 0.3 + p.x * 0.4 : (x1 + x2) / 2;
+  } else if (mac && !mac.demo && kam.ilk) { vh = kam.hvh; orta = kam.x + kam.w / 2; } // herkes havadayken kadraj bekler
+  // uzaklaşma çabuk, yakınlaşma ağırdan: ekran nefes alır gibi oynamasın
+  if (!kam.ilk || vh >= kam.hvh) { kam.hvh = vh; kam.bekle = 1.2; }
+  else { kam.bekle -= dt; if (kam.bekle <= 0 && vh < kam.hvh * 0.9) kam.hvh += (vh - kam.hvh) * (1 - Math.exp(-dt * 0.9)); }
+  const yum = (h) => kam.ilk ? 1 - Math.exp(-dt * h) : 1;
+  const eskiVh = kam.ilk ? kam.w / oran : kam.hvh, yeniVh = eskiVh + (kam.hvh - eskiVh) * yum(5), vw = yeniVh * oran;
+  const tas = Math.max(0, (vw - W) / 2) + (vw < W ? 14 : 0); // kenardan aşağı uçanı da gösterecek kadar pay
+  let hx = Math.max(-tas, Math.min(W + tas - vw, orta - vw / 2));
+  if (p) hx = Math.min(p.x - vw * 0.2, Math.max(p.x - vw * 0.8, hx)); // oyuncu hiçbir zaman tuşların arkasına ya da kenara düşmez
+  const eskiOrta = kam.x + kam.w / 2, yeniOrta = kam.ilk ? eskiOrta + (hx + vw / 2 - eskiOrta) * yum(4.5) : hx + vw / 2;
+  const tabanY = zemin - taban * yeniVh, bas = p ? p.y - p.boy - 9 : tabanY;
+  kam.yuk = kam.ilk ? kam.yuk + (Math.min(30, Math.max(0, tabanY - bas)) - kam.yuk) * yum(6) : 0;
+  kam.w = vw; kam.h = yeniVh; kam.x = yeniOrta - vw / 2; kam.y = tabanY - kam.yuk; kam.ilk = true;
 }
 function dovuscuCiz(t, f) {
   if (f.olu) return;
@@ -1227,7 +1242,7 @@ function ciz(dt) {
     t.globalAlpha = Math.min(1, p.t * 3); t.fillStyle = p.r; t.fillRect(Math.round(p.x), Math.round(p.y), p.b, p.b); t.globalAlpha = 1;
   }
   // kamera: dövüşçüleri takip eder, yakınlaşınca büyütür
-  kameraGuncelle();
+  kameraGuncelle(dt);
   if (!octx) octx = oyunC.getContext("2d");
   const o = octx, sc = oyunC.width / kam.w; o.imageSmoothingEnabled = false;
   const sx = sarsinti > 0 ? (Math.random() - 0.5) * 6 * sarsinti * sc : 0, sy = sarsinti > 0 ? (Math.random() - 0.5) * 6 * sarsinti * sc : 0;
@@ -2082,6 +2097,8 @@ function duelSecimAc(mod) {
 /* ---------------- BAŞLAT (tüm modüller yüklendikten sonra) ---------------- */
 document.addEventListener("visibilitychange", () => { if (document.hidden) { kaydet(); durdur(); } else onceki = performance.now(); });
 window.addEventListener("resize", () => setTimeout(boyutla, 50));
+window.addEventListener("scroll", () => { if (scrollX || scrollY) scrollTo(0, 0); }, { passive: true });
+$("app").addEventListener("touchmove", (e) => { if (e.cancelable) e.preventDefault(); }, { passive: false }); // dövüş sırasında parmak hareketi sayfayı oynatmaz
 r3Baslat(); boyutla(); menuAc();
 setTimeout(() => { if (gunlukDurum().alinabilir && S.ist.mac > 0) gunlukPencere(); }, 700);
 if (window.magaza) window.magaza.geriYukle().then((l) => l.forEach((id) => (id === "vip_pass" || id === "starter_pack") && urunVer(id, true)));
