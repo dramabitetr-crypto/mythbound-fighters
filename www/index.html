@@ -203,6 +203,13 @@
   /* Eski telefon (WebView 84'ten eski): esnek kutu aralığı yok, yerine kenar boşluğu */
   .bosluksuz #hud > * + *, .bosluksuz .kart > * + *, .bosluksuz .para > * + *, .bosluksuz .stat > * + *, .bosluksuz .dTaraf > * + *, .bosluksuz .dSatir > * + *, .bosluksuz .teklif .buyuk > * + *, .bosluksuz .odul > * + * { margin-left: 5px; }
   .bosluksuz .ustBar > * + *, .bosluksuz .yanyana > * + *, .bosluksuz .detay > * + *, .bosluksuz .vsKap > * + * { margin-left: 9px; } .bosluksuz .secici > * { margin: 3px; } .bosluksuz #eMenu .yanyana > * + * { margin-left: 9px; }
+  /* Canlı yayın */
+  #cSerit { position: absolute; display: none; left: calc(var(--sol) + 8px); top: 40px; width: 230px; max-width: 46vw; z-index: 2; font-weight: 800; font-size: 11px; line-height: 1.25; text-shadow: 0 1px 2px #000; }
+  .cUst { display: flex; align-items: center; margin-bottom: 3px; } .cUst b { font-size: 13px; color: var(--altin); margin-right: 8px; white-space: nowrap; } .cUst span { font-size: 9px; padding: 1px 6px; border-radius: 6px; background: rgba(10,6,20,.7); white-space: nowrap; } .cUst .bagli { background: #1f8a3a; } .cUst .yanlis, .cUst .ad { background: #b02030; }
+  .cSira { color: #d9c8ff; margin-bottom: 3px; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+  .cMsj { background: rgba(10,6,20,.6); border-radius: 7px; padding: 3px 7px; margin-bottom: 3px; overflow: hidden; overflow-wrap: anywhere; } .cMsj b { color: #ffcf4a; }
+  .menude #cSerit { visibility: hidden; }
+  .cEt { display: block; text-align: left; font-size: 12px; font-weight: 800; margin: 6px 0; } .cEt input { display: block; width: 100%; margin-top: 3px; height: 38px; font: inherit; font-size: 15px; background: #1b1230; color: var(--metin); border: 2px solid var(--cizgi); border-radius: 10px; padding: 0 10px; user-select: text; -webkit-user-select: text; }
 </style>
 <script>/* Çok eski telefonlarda kutular arası boşluk çalışmaz; varsa "bosluksuz" sınıfı devreye girer */
 (function(){var d=document.createElement("div");d.style.cssText="display:flex;flex-direction:column;row-gap:1px;position:absolute";d.appendChild(document.createElement("i"));d.appendChild(document.createElement("i"));document.documentElement.appendChild(d);if(d.scrollHeight!==1)document.documentElement.classList.add("bosluksuz");d.remove();})();</script>
@@ -248,6 +255,7 @@
 <script src="ses.js"></script>
 <script src="dovuscu.js"></script>
 <script src="sahne.js"></script>
+<script src="canli.js"></script>
 <script>
 "use strict";
 /* ================================================================
@@ -645,7 +653,7 @@ function yaziCiz3D() {
   const sc = c.width / kam.w; o.textAlign = "center";
   if (!mac.demo && mac.mod !== "duel") for (const f of mac.dovuscular) { if (f.olu || f.ko > 0) continue;
     const [x, y] = ekranaYansit(f.x, f.y - f.boy - 6, 0), boy = Math.round(Math.min(sc, 4.5) * 4.4);
-    o.font = `900 ${boy}px "Trebuchet MS", Roboto, sans-serif`; const yz = f.oyuncu ? T("you") : f.ad;
+    o.font = `900 ${boy}px "Trebuchet MS", Roboto, sans-serif`; const yz = f.oyuncu && mac.mod !== "canli" ? T("you") : f.ad; if (f.balon) { canliBalon(o, f, x, y, boy); o.font = `900 ${boy}px "Trebuchet MS", Roboto, sans-serif`; }
     o.lineWidth = Math.max(2, boy / 4); o.strokeStyle = "#140c26"; o.strokeText(yz, x, y); o.fillStyle = f.renk; o.fillText(yz, x, y);
     // can çubuğu
     const bw = boy * 3.2, bh = Math.max(3, boy / 3.5), bx = x - bw / 2, by = y + boy * 0.25;
@@ -937,6 +945,7 @@ function isabetKontrol(f, dash) {
   }
 }
 function vur(saldiran, o, hasar, itme, yon, yukari = 0) {
+  if (mac.mod === "canli" && saldiran && saldiran.ai && o.ai) return; // canlı yayında izleyiciler birbirine değil yayıncıya vurur
   if (o.koru > 0 || (o.esya && o.esya.t === "shield")) { if (o.esya && o.esya.t === "shield") { kivilcim(o.x, o.y - 8, "#9fefff", 6); SES.ton(900, 0.06, "square", 0.05); } return; }
   hasar *= 0.72; o.can -= hasar; o.sonVuran = saldiran; o.sonVurT = 4;
   const etki = itme * 0.62 * (1 + (1 - Math.max(0, o.can) / o.maxCan) * 1.7) / (o.olcek > 1 ? 1.6 : 1);
@@ -966,7 +975,7 @@ function ol(f) {
   f.olu = true; f.ko = 0; f.canlar--; f.dogma = 1.4; f.esya = null; f.durum = "dur";
   const katil = f.sonVurT > 0 ? f.sonVuran : null;
   if (katil && katil !== f) { katil.koSayi++; if (katil.oyuncu && !mac.demo) S.ist.ko++; }
-  hudGuncelle(); kazananKontrol();
+  hudGuncelle(); if (mac.mod === "canli") return canliOldu(f, katil); kazananKontrol();
 }
 function yenidenDog(f) {
   const xs = mac.M.dog; f.x = xs[Math.floor(Math.random() * xs.length)]; f.y = Math.max(-8, Math.min(44, kam.y + 20)); f.vx = 0; f.vy = 0; f.dogus = true; f.can = f.maxCan; f.olu = false; f.koru = 2; f.sersem = 0; f.yerde = false;
@@ -1150,7 +1159,7 @@ function guncelle(dt) {
   tusBasildi.clear();
   for (const f of mac.dovuscular) { guncelleDovuscu(f, dt); f.onceki = Object.assign({}, f.girdi); }
   // oyuncu tek seferlik dokunmatik basışları: basılı tutma doğal; klavye/dokunma "basildi" kenar tespiti ile çalışır
-  guncelleMermiler(dt); guncelleSandiklar(dt);
+  guncelleMermiler(dt); guncelleSandiklar(dt); if (mac.mod === "canli") canliAdim(dt);
   }
   for (const p of parcaciklar) { p.t -= dt; if (p.halka) continue; p.vy += (p.g || 0) * dt; p.x += (p.vx || 0) * dt; p.y += (p.vy || 0) * dt; }
   parcaciklar = parcaciklar.filter((p) => p.t > 0); if (parcaciklar.length > 400) parcaciklar.splice(0, parcaciklar.length - 400);
@@ -1306,7 +1315,7 @@ function hudKur() {
   const h = $("hud"); h.innerHTML = "";
   if (!mac || mac.demo) return;
   for (const f of mac.dovuscular) { const d = document.createElement("div"); d.className = "kart"; d.style.borderColor = f.renk;
-    d.innerHTML = `<img src="${portreUrl(f)}"><div class="ic"><div class="ad"><span style="color:${f.renk}">${f.oyuncu ? T("you") : f.ad}</span><span class="cn"></span></div><div class="can"><i></i></div></div>`; h.appendChild(d); f._kart = d; }
+    d.innerHTML = `<img src="${portreUrl(f)}"><div class="ic"><div class="ad"><span style="color:${f.renk}">${f.oyuncu && mac.mod !== "canli" ? T("you") : kacis(f.ad)}</span><span class="cn"></span></div><div class="can"><i></i></div></div>`; h.appendChild(d); f._kart = d; }
   hudGuncelle();
 }
 function hudGuncelle() {
@@ -1394,6 +1403,7 @@ function macBitir(kazandi) {
   if (kazandi) SES.zafer(); else SES.ton(200, 0.8, "triangle", 0.15, -120);
 }
 function sonucGoster() {
+  if (mac.mod === "canli") return canliSonuc();
   const k = mac.kazandi, p = mac.oyuncu; macSayac++;
   let altin = 0, elmas = 0, yildiz = 0, metin = "";
   if (mac.mod === "macera") {
@@ -1440,6 +1450,7 @@ function demoBaslat() {
   macBaslat({ harita: hn, demo: true, zor: 0.7, botCan: 2, botlar: secim.map((h) => ({ tip: "kahraman", h, ad: h.ad, ozel: OZ[h.id].ozel, can: OZ[h.id].can })) });
 }
 function menuAc() {
+  canliKapat();
   if (!mac || !mac.demo) demoBaslat();
   duel = null; tusModu("brawl");
   const e = $("eMenu");
@@ -1450,7 +1461,7 @@ function menuAc() {
     <div class="yanyana"><button class="menuBtn mavi" id="mVs">${T("versus")}</button><button class="menuBtn mavi" id="mAnt">${T("training")}</button></div>
     <div class="menuBaslik">${T("arenaMode")}</div>
     <div class="yanyana"><button class="menuBtn" id="mMacera" style="background:linear-gradient(#ffb36b,#d9732a)">${T("adventure")}</button><button class="menuBtn" id="mHizli" style="background:linear-gradient(#ffb36b,#d9732a)">${T("quick")}</button></div>
-    <button class="menuBtn mor" id="mOnline">${T("online")} <small>${T("onlineSub")}</small><span class="rozet">${T("soon")}</span></button>
+    <div class="yanyana"><button class="menuBtn mor" id="mCanli">${CT("t")}</button><button class="menuBtn mor" id="mOnline">${T("online")}<span class="rozet">${T("soon")}</span></button></div>
     <div class="yanyana"><button class="menuBtn yesil" id="mKah">${T("heroes")}</button><button class="menuBtn yesil" id="mMag">${T("shop")}</button></div>
     <div class="ipucuSatir">${T("tip")}</div>`;
   ekranAc("eMenu");
@@ -1459,6 +1470,7 @@ function menuAc() {
   $("mVs").onclick = () => { SES.hazirla(); SES.dokun(); duelSecimAc("vs"); };
   $("mAnt").onclick = () => { SES.hazirla(); SES.dokun(); duelSecimAc("antrenman"); };
   $("mHizli").onclick = () => { SES.hazirla(); SES.dokun(); secimAc(); };
+  $("mCanli").onclick = () => { SES.hazirla(); SES.dokun(); canliAc(); };
   $("mOnline").onclick = () => { SES.dokun(); pencereAc(`<h2>${T("online")}</h2><p>${T("onlineText")}</p><button class="btn" data-kapat>${T("ok")}</button>`); };
   $("mKah").onclick = () => { SES.dokun(); kahramanAc(); };
   $("mMag").onclick = () => { SES.dokun(); magazaAc(); };
